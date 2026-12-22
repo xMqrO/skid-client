@@ -1,0 +1,53 @@
+{
+	"gradientStartColor": {
+		"value": [
+			0, 
+			0, 
+			0, 
+			75
+		],
+		"class": "org.polyfrost.compose.render.PolyColor"
+	},
+	"useGradient": true,
+	"forceDisabledScreens": [
+		"net.irisshaders.iris.gui.screen.ShaderPackScreen", 
+		"org.polyfrost.oneconfig.internal.ui.compose.impls.OneConfigUIScreen"
+	],
+	"configVersion": 4,
+	"blurTitleScreen": false,
+	"blurContainers": true,
+	"blurBooks": true,
+	"reduceInGameBlur": false,
+	"showScreenID": false,
+	"fadeOutTimeMillis": 300,
+	"fadeTimeMillis": 300,
+	"enabled": false,
+	"blurAnimationCurve": {
+		"class": "eu.midnightdust.blur.BlurConfig$Easing",
+		"value": "FLAT"
+	},
+	"backgroundAnimationCurve": {
+		"class": "eu.midnightdust.blur.BlurConfig$Easing",
+		"value": "FLAT"
+	},
+	"gradientEndColor": {
+		"value": [
+			0, 
+			0, 
+			0, 
+			75
+		],
+		"class": "org.polyfrost.compose.render.PolyColor"
+	},
+	"blurDeathScreen": false,
+	"gradientRotation": 0,
+	"blurSigns": true,
+	"blurCommandBlocks": true,
+	"radius": 8,
+	"darkenTitleScreen": false,
+	"forceEnabledScreens": [
+		"dev.emi.emi.screen.RecipeScreen", 
+		"mezz.jei.gui.recipes.RecipesGui", 
+		"me.shedaniel.rei.impl.client.gui.screen.DefaultDisplayViewingScreen"
+	]
+}

@@ -1,0 +1,8 @@
+{
+	"enableInSingleplayer": true,
+	"useDiscreteConfirmation": false,
+	"confirmEnabled": true,
+	"confirmDelay": 0.0,
+	"enableInMultiplayer": true,
+	"confirmOnLeft": false
+}

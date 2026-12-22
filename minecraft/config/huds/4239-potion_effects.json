@@ -1,0 +1,1599 @@
+{
+	"showInScreens": true,
+	"showShadow": false,
+	"layoutRefH": 556.0,
+	"bgChroma": false,
+	"strength": {
+		"iconBlink": true,
+		"iconSpacing": 3.0,
+		"iconEnabled": true,
+		"permanentEffects": [
+			true, 
+			true
+		],
+		"showAmplifier": true,
+		"nameColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ambientFilter": [
+			true, 
+			true
+		],
+		"customName": "#effect",
+		"amplifierStyle": 0,
+		"durationRange": [],
+		"nameEnabled": true,
+		"nameFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"durationBlink": true,
+		"caseType": 0,
+		"durationFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"showEffects": true,
+		"amplifierRange": [],
+		"durationColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"blinkThreshold": 10.0,
+		"durationEnabled": true,
+		"overriddenOptions": [],
+		"nameBlink": true
+	},
+	"customScale": 1.0,
+	"regeneration": {
+		"iconBlink": true,
+		"iconSpacing": 3.0,
+		"iconEnabled": true,
+		"permanentEffects": [
+			true, 
+			true
+		],
+		"showAmplifier": true,
+		"nameColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ambientFilter": [
+			true, 
+			true
+		],
+		"customName": "#effect",
+		"amplifierStyle": 0,
+		"durationRange": [],
+		"nameEnabled": true,
+		"nameFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"durationBlink": true,
+		"caseType": 0,
+		"durationFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"showEffects": true,
+		"amplifierRange": [],
+		"durationColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"blinkThreshold": 10.0,
+		"durationEnabled": true,
+		"overriddenOptions": [],
+		"nameBlink": true
+	},
+	"relativeY": -37.592728,
+	"shadowChroma": false,
+	"relativeX": 0.0,
+	"section": {
+		"class": "org.polyfrost.oneconfig.api.hud.v1.Section",
+		"value": "CenterLeft"
+	},
+	"harmful": {
+		"iconBlink": true,
+		"iconSpacing": 3.0,
+		"iconEnabled": true,
+		"permanentEffects": [
+			true, 
+			true
+		],
+		"showAmplifier": true,
+		"nameColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ambientFilter": [
+			true, 
+			true
+		],
+		"customName": "#effect",
+		"amplifierStyle": 0,
+		"durationRange": [],
+		"nameEnabled": true,
+		"nameFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"durationBlink": true,
+		"caseType": 0,
+		"durationFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"showEffects": true,
+		"amplifierRange": [],
+		"durationColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"blinkThreshold": 10.0,
+		"durationEnabled": true,
+		"overriddenOptions": [],
+		"nameBlink": true
+	},
+	"anchorOffsetY": 0.0,
+	"saturation": {
+		"iconBlink": true,
+		"iconSpacing": 3.0,
+		"iconEnabled": true,
+		"permanentEffects": [
+			true, 
+			true
+		],
+		"showAmplifier": true,
+		"nameColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ambientFilter": [
+			true, 
+			true
+		],
+		"customName": "#effect",
+		"amplifierStyle": 0,
+		"durationRange": [],
+		"nameEnabled": true,
+		"nameFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"durationBlink": true,
+		"caseType": 0,
+		"durationFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"showEffects": true,
+		"amplifierRange": [],
+		"durationColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"blinkThreshold": 10.0,
+		"durationEnabled": true,
+		"overriddenOptions": [],
+		"nameBlink": true
+	},
+	"anchorOffsetX": 0.0,
+	"mining_fatigue": {
+		"iconBlink": true,
+		"iconSpacing": 3.0,
+		"iconEnabled": true,
+		"permanentEffects": [
+			true, 
+			true
+		],
+		"showAmplifier": true,
+		"nameColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ambientFilter": [
+			true, 
+			true
+		],
+		"customName": "#effect",
+		"amplifierStyle": 0,
+		"durationRange": [],
+		"nameEnabled": true,
+		"nameFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"durationBlink": true,
+		"caseType": 0,
+		"durationFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"showEffects": true,
+		"amplifierRange": [],
+		"durationColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"blinkThreshold": 10.0,
+		"durationEnabled": true,
+		"overriddenOptions": [],
+		"nameBlink": true
+	},
+	"showBackground": false,
+	"instant_damage": {
+		"iconBlink": true,
+		"iconSpacing": 3.0,
+		"iconEnabled": true,
+		"permanentEffects": [
+			true, 
+			true
+		],
+		"showAmplifier": true,
+		"nameColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ambientFilter": [
+			true, 
+			true
+		],
+		"customName": "#effect",
+		"amplifierStyle": 0,
+		"durationRange": [],
+		"nameEnabled": true,
+		"nameFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"durationBlink": true,
+		"caseType": 0,
+		"durationFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"showEffects": true,
+		"amplifierRange": [],
+		"durationColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"blinkThreshold": 10.0,
+		"durationEnabled": true,
+		"overriddenOptions": [],
+		"nameBlink": true
+	},
+	"showKey": -1,
+	"locked": false,
+	"shadowColor": 1073741824,
+	"formattingInitialized": false,
+	"night_vision": {
+		"iconBlink": true,
+		"iconSpacing": 3.0,
+		"iconEnabled": true,
+		"permanentEffects": [
+			true, 
+			true
+		],
+		"showAmplifier": true,
+		"nameColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ambientFilter": [
+			true, 
+			true
+		],
+		"customName": "#effect",
+		"amplifierStyle": 0,
+		"durationRange": [],
+		"nameEnabled": true,
+		"nameFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"durationBlink": true,
+		"caseType": 0,
+		"durationFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"showEffects": true,
+		"amplifierRange": [],
+		"durationColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"blinkThreshold": 10.0,
+		"durationEnabled": true,
+		"overriddenOptions": [],
+		"nameBlink": true
+	},
+	"anchorTargetId": "",
+	"textAlign": 1,
+	"blindness": {
+		"iconBlink": true,
+		"iconSpacing": 3.0,
+		"iconEnabled": true,
+		"permanentEffects": [
+			true, 
+			true
+		],
+		"showAmplifier": true,
+		"nameColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ambientFilter": [
+			true, 
+			true
+		],
+		"customName": "#effect",
+		"amplifierStyle": 0,
+		"durationRange": [],
+		"nameEnabled": true,
+		"nameFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"durationBlink": true,
+		"caseType": 0,
+		"durationFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"showEffects": true,
+		"amplifierRange": [],
+		"durationColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"blinkThreshold": 10.0,
+		"durationEnabled": true,
+		"overriddenOptions": [],
+		"nameBlink": true
+	},
+	"absorption": {
+		"iconBlink": true,
+		"iconSpacing": 3.0,
+		"iconEnabled": true,
+		"permanentEffects": [
+			true, 
+			true
+		],
+		"showAmplifier": true,
+		"nameColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ambientFilter": [
+			true, 
+			true
+		],
+		"customName": "#effect",
+		"amplifierStyle": 0,
+		"durationRange": [],
+		"nameEnabled": true,
+		"nameFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"durationBlink": true,
+		"caseType": 0,
+		"durationFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"showEffects": true,
+		"amplifierRange": [],
+		"durationColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"blinkThreshold": 10.0,
+		"durationEnabled": true,
+		"overriddenOptions": [],
+		"nameBlink": true
+	},
+	"water_breathing": {
+		"iconBlink": true,
+		"iconSpacing": 3.0,
+		"iconEnabled": true,
+		"permanentEffects": [
+			true, 
+			true
+		],
+		"showAmplifier": true,
+		"nameColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ambientFilter": [
+			true, 
+			true
+		],
+		"customName": "#effect",
+		"amplifierStyle": 0,
+		"durationRange": [],
+		"nameEnabled": true,
+		"nameFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"durationBlink": true,
+		"caseType": 0,
+		"durationFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"showEffects": true,
+		"amplifierRange": [],
+		"durationColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"blinkThreshold": 10.0,
+		"durationEnabled": true,
+		"overriddenOptions": [],
+		"nameBlink": true
+	},
+	"neutral": {
+		"iconBlink": true,
+		"iconSpacing": 3.0,
+		"iconEnabled": true,
+		"permanentEffects": [
+			true, 
+			true
+		],
+		"showAmplifier": true,
+		"nameColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ambientFilter": [
+			true, 
+			true
+		],
+		"customName": "#effect",
+		"amplifierStyle": 0,
+		"durationRange": [],
+		"nameEnabled": true,
+		"nameFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"durationBlink": true,
+		"caseType": 0,
+		"durationFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"showEffects": true,
+		"amplifierRange": [],
+		"durationColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"blinkThreshold": 10.0,
+		"durationEnabled": true,
+		"overriddenOptions": [],
+		"nameBlink": true
+	},
+	"slowness": {
+		"iconBlink": true,
+		"iconSpacing": 3.0,
+		"iconEnabled": true,
+		"permanentEffects": [
+			true, 
+			true
+		],
+		"showAmplifier": true,
+		"nameColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ambientFilter": [
+			true, 
+			true
+		],
+		"customName": "#effect",
+		"amplifierStyle": 0,
+		"durationRange": [],
+		"nameEnabled": true,
+		"nameFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"durationBlink": true,
+		"caseType": 0,
+		"durationFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"showEffects": true,
+		"amplifierRange": [],
+		"durationColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"blinkThreshold": 10.0,
+		"durationEnabled": true,
+		"overriddenOptions": [],
+		"nameBlink": true
+	},
+	"fire_resistance": {
+		"iconBlink": true,
+		"iconSpacing": 3.0,
+		"iconEnabled": true,
+		"permanentEffects": [
+			true, 
+			true
+		],
+		"showAmplifier": true,
+		"nameColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ambientFilter": [
+			true, 
+			true
+		],
+		"customName": "#effect",
+		"amplifierStyle": 0,
+		"durationRange": [],
+		"nameEnabled": true,
+		"nameFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"durationBlink": true,
+		"caseType": 0,
+		"durationFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"showEffects": true,
+		"amplifierRange": [],
+		"durationColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"blinkThreshold": 10.0,
+		"durationEnabled": true,
+		"overriddenOptions": [],
+		"nameBlink": true
+	},
+	"staticWidth": false,
+	"textColor": -1,
+	"jump_boost": {
+		"iconBlink": true,
+		"iconSpacing": 3.0,
+		"iconEnabled": true,
+		"permanentEffects": [
+			true, 
+			true
+		],
+		"showAmplifier": true,
+		"nameColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ambientFilter": [
+			true, 
+			true
+		],
+		"customName": "#effect",
+		"amplifierStyle": 0,
+		"durationRange": [],
+		"nameEnabled": true,
+		"nameFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"durationBlink": true,
+		"caseType": 0,
+		"durationFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"showEffects": true,
+		"amplifierRange": [],
+		"durationColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"blinkThreshold": 10.0,
+		"durationEnabled": true,
+		"overriddenOptions": [],
+		"nameBlink": true
+	},
+	"bgChromaSpeed": 1.0,
+	"resistance": {
+		"iconBlink": true,
+		"iconSpacing": 3.0,
+		"iconEnabled": true,
+		"permanentEffects": [
+			true, 
+			true
+		],
+		"showAmplifier": true,
+		"nameColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ambientFilter": [
+			true, 
+			true
+		],
+		"customName": "#effect",
+		"amplifierStyle": 0,
+		"durationRange": [],
+		"nameEnabled": true,
+		"nameFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"durationBlink": true,
+		"caseType": 0,
+		"durationFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"showEffects": true,
+		"amplifierRange": [],
+		"durationColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"blinkThreshold": 10.0,
+		"durationEnabled": true,
+		"overriddenOptions": [],
+		"nameBlink": true
+	},
+	"nausea": {
+		"iconBlink": true,
+		"iconSpacing": 3.0,
+		"iconEnabled": true,
+		"permanentEffects": [
+			true, 
+			true
+		],
+		"showAmplifier": true,
+		"nameColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ambientFilter": [
+			true, 
+			true
+		],
+		"customName": "#effect",
+		"amplifierStyle": 0,
+		"durationRange": [],
+		"nameEnabled": true,
+		"nameFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"durationBlink": true,
+		"caseType": 0,
+		"durationFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"showEffects": true,
+		"amplifierRange": [],
+		"durationColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"blinkThreshold": 10.0,
+		"durationEnabled": true,
+		"overriddenOptions": [],
+		"nameBlink": true
+	},
+	"invisibility": {
+		"iconBlink": true,
+		"iconSpacing": 3.0,
+		"iconEnabled": true,
+		"permanentEffects": [
+			true, 
+			true
+		],
+		"showAmplifier": true,
+		"nameColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ambientFilter": [
+			true, 
+			true
+		],
+		"customName": "#effect",
+		"amplifierStyle": 0,
+		"durationRange": [],
+		"nameEnabled": true,
+		"nameFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"durationBlink": true,
+		"caseType": 0,
+		"durationFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"showEffects": true,
+		"amplifierRange": [],
+		"durationColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"blinkThreshold": 10.0,
+		"durationEnabled": true,
+		"overriddenOptions": [],
+		"nameBlink": true
+	},
+	"hunger": {
+		"iconBlink": true,
+		"iconSpacing": 3.0,
+		"iconEnabled": true,
+		"permanentEffects": [
+			true, 
+			true
+		],
+		"showAmplifier": true,
+		"nameColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ambientFilter": [
+			true, 
+			true
+		],
+		"customName": "#effect",
+		"amplifierStyle": 0,
+		"durationRange": [],
+		"nameEnabled": true,
+		"nameFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"durationBlink": true,
+		"caseType": 0,
+		"durationFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"showEffects": true,
+		"amplifierRange": [],
+		"durationColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"blinkThreshold": 10.0,
+		"durationEnabled": true,
+		"overriddenOptions": [],
+		"nameBlink": true
+	},
+	"layoutRefW": 960.0,
+	"hideVanillaEffects": false,
+	"textUnderline": false,
+	"beneficial": {
+		"iconBlink": true,
+		"iconSpacing": 3.0,
+		"iconEnabled": true,
+		"permanentEffects": [
+			true, 
+			true
+		],
+		"showAmplifier": true,
+		"nameColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ambientFilter": [
+			true, 
+			true
+		],
+		"customName": "#effect",
+		"amplifierStyle": 0,
+		"durationRange": [],
+		"nameEnabled": true,
+		"nameFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"durationBlink": true,
+		"caseType": 0,
+		"durationFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"showEffects": true,
+		"amplifierRange": [],
+		"durationColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"blinkThreshold": 10.0,
+		"durationEnabled": true,
+		"overriddenOptions": [],
+		"nameBlink": true
+	},
+	"layoutMode": 0,
+	"listDirection": 0,
+	"padBottom": 0.0,
+	"alignment": {
+		"class": "org.polyfrost.compose.layout.PolyAlign",
+		"value": "Center"
+	},
+	"fullShadow": false,
+	"toggleKey": -1,
+	"shadowOffsetX": 2.0,
+	"staticW": 200.0,
+	"shadowOffsetY": 2.0,
+	"hidden": false,
+	"anchorPoint": {
+		"class": "org.polyfrost.oneconfig.api.hud.v1.HudAnchor",
+		"value": "TopLeft"
+	},
+	"selfAnchorPoint": {
+		"class": "org.polyfrost.oneconfig.api.hud.v1.HudAnchor",
+		"value": "Auto"
+	},
+	"showInChat": true,
+	"keepBgWhenHidden": false,
+	"global": {
+		"iconBlink": true,
+		"iconSpacing": 3.0,
+		"iconEnabled": true,
+		"permanentEffects": [
+			true, 
+			true
+		],
+		"showAmplifier": true,
+		"nameColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ambientFilter": [
+			true, 
+			true
+		],
+		"customName": "#effect",
+		"amplifierStyle": 0,
+		"durationRange": [],
+		"nameEnabled": true,
+		"nameFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"durationBlink": true,
+		"categoryFilter": [
+			true, 
+			true, 
+			true
+		],
+		"durationFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"showEffects": true,
+		"separateFormatting": false,
+		"amplifierRange": [],
+		"durationColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"blinkThreshold": 10.0,
+		"durationEnabled": true,
+		"nameBlink": true
+	},
+	"ambient": {
+		"iconBlink": true,
+		"iconSpacing": 3.0,
+		"iconEnabled": true,
+		"showAmplifier": true,
+		"nameColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"customName": "#effect",
+		"amplifierStyle": 0,
+		"durationRange": [],
+		"nameEnabled": true,
+		"nameFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"durationBlink": true,
+		"caseType": 0,
+		"durationFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"showEffects": true,
+		"amplifierRange": [],
+		"durationColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"blinkThreshold": 10.0,
+		"durationEnabled": true,
+		"overriddenOptions": [],
+		"nameBlink": true
+	},
+	"speed": {
+		"iconBlink": true,
+		"iconSpacing": 3.0,
+		"iconEnabled": true,
+		"permanentEffects": [
+			true, 
+			true
+		],
+		"showAmplifier": true,
+		"nameColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ambientFilter": [
+			true, 
+			true
+		],
+		"customName": "#effect",
+		"amplifierStyle": 0,
+		"durationRange": [],
+		"nameEnabled": true,
+		"nameFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"durationBlink": true,
+		"caseType": 0,
+		"durationFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"showEffects": true,
+		"amplifierRange": [],
+		"durationColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"blinkThreshold": 10.0,
+		"durationEnabled": true,
+		"overriddenOptions": [],
+		"nameBlink": true
+	},
+	"overrideOptionsVersion": 2,
+	"caseType": 0,
+	"posSchema": 1,
+	"padRight": 0.0,
+	"weakness": {
+		"iconBlink": true,
+		"iconSpacing": 3.0,
+		"iconEnabled": true,
+		"permanentEffects": [
+			true, 
+			true
+		],
+		"showAmplifier": true,
+		"nameColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ambientFilter": [
+			true, 
+			true
+		],
+		"customName": "#effect",
+		"amplifierStyle": 0,
+		"durationRange": [],
+		"nameEnabled": true,
+		"nameFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"durationBlink": true,
+		"caseType": 0,
+		"durationFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"showEffects": true,
+		"amplifierRange": [],
+		"durationColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"blinkThreshold": 10.0,
+		"durationEnabled": true,
+		"overriddenOptions": [],
+		"nameBlink": true
+	},
+	"spacing": 2.0,
+	"bgColor": -2147483648,
+	"sorting": [],
+	"textWeight": {
+		"class": "org.polyfrost.oneconfig.api.hud.v1.Weight",
+		"value": "Regular"
+	},
+	"health_boost": {
+		"iconBlink": true,
+		"iconSpacing": 3.0,
+		"iconEnabled": true,
+		"permanentEffects": [
+			true, 
+			true
+		],
+		"showAmplifier": true,
+		"nameColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ambientFilter": [
+			true, 
+			true
+		],
+		"customName": "#effect",
+		"amplifierStyle": 0,
+		"durationRange": [],
+		"nameEnabled": true,
+		"nameFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"durationBlink": true,
+		"caseType": 0,
+		"durationFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"showEffects": true,
+		"amplifierRange": [],
+		"durationColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"blinkThreshold": 10.0,
+		"durationEnabled": true,
+		"overriddenOptions": [],
+		"nameBlink": true
+	},
+	"padLeft": 0.0,
+	"instant_health": {
+		"iconBlink": true,
+		"iconSpacing": 3.0,
+		"iconEnabled": true,
+		"permanentEffects": [
+			true, 
+			true
+		],
+		"showAmplifier": true,
+		"nameColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ambientFilter": [
+			true, 
+			true
+		],
+		"customName": "#effect",
+		"amplifierStyle": 0,
+		"durationRange": [],
+		"nameEnabled": true,
+		"nameFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"durationBlink": true,
+		"caseType": 0,
+		"durationFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"showEffects": true,
+		"amplifierRange": [],
+		"durationColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"blinkThreshold": 10.0,
+		"durationEnabled": true,
+		"overriddenOptions": [],
+		"nameBlink": true
+	},
+	"poison": {
+		"iconBlink": true,
+		"iconSpacing": 3.0,
+		"iconEnabled": true,
+		"permanentEffects": [
+			true, 
+			true
+		],
+		"showAmplifier": true,
+		"nameColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ambientFilter": [
+			true, 
+			true
+		],
+		"customName": "#effect",
+		"amplifierStyle": 0,
+		"durationRange": [],
+		"nameEnabled": true,
+		"nameFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"durationBlink": true,
+		"caseType": 0,
+		"durationFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"showEffects": true,
+		"amplifierRange": [],
+		"durationColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"blinkThreshold": 10.0,
+		"durationEnabled": true,
+		"overriddenOptions": [],
+		"nameBlink": true
+	},
+	"mergeBackground": true,
+	"padTop": 0.0,
+	"showInF3": true,
+	"showInTab": true,
+	"textChroma": false,
+	"textScale": 1.2554233,
+	"useGuiScale": true,
+	"overrides": [],
+	"shadowChromaSpeed": 1.0,
+	"growthAnchor": {
+		"class": "org.polyfrost.oneconfig.api.hud.v1.HudAnchor",
+		"value": "Auto"
+	},
+	"haste": {
+		"iconBlink": true,
+		"iconSpacing": 3.0,
+		"iconEnabled": true,
+		"permanentEffects": [
+			true, 
+			true
+		],
+		"showAmplifier": true,
+		"nameColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ambientFilter": [
+			true, 
+			true
+		],
+		"customName": "#effect",
+		"amplifierStyle": 0,
+		"durationRange": [],
+		"nameEnabled": true,
+		"nameFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"durationBlink": true,
+		"caseType": 0,
+		"durationFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"showEffects": true,
+		"amplifierRange": [],
+		"durationColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"blinkThreshold": 10.0,
+		"durationEnabled": true,
+		"overriddenOptions": [],
+		"nameBlink": true
+	},
+	"fixedGuiScale": 1.0,
+	"staticH": 48.0,
+	"textChromaSpeed": 1.0,
+	"textItalic": false,
+	"textAlignment": 0,
+	"textBold": false,
+	"hudClass": "org.polyfrost.evergreenhud.client.hud.potion.PotionEffectsHud",
+	"mergeDiagonally": false,
+	"wither": {
+		"iconBlink": true,
+		"iconSpacing": 3.0,
+		"iconEnabled": true,
+		"permanentEffects": [
+			true, 
+			true
+		],
+		"showAmplifier": true,
+		"nameColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ambientFilter": [
+			true, 
+			true
+		],
+		"customName": "#effect",
+		"amplifierStyle": 0,
+		"durationRange": [],
+		"nameEnabled": true,
+		"nameFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"durationBlink": true,
+		"caseType": 0,
+		"durationFormatting": [
+			false, 
+			false, 
+			false
+		],
+		"showEffects": true,
+		"amplifierRange": [],
+		"durationColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"blinkThreshold": 10.0,
+		"durationEnabled": true,
+		"overriddenOptions": [],
+		"nameBlink": true
+	},
+	"reversed": false,
+	"font": {
+		"class": "org.polyfrost.oneconfig.api.hud.v1.Font",
+		"value": "Minecraft"
+	},
+	"bgRadius": 4.0
+}

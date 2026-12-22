@@ -1,0 +1,109 @@
+{
+	"showInScreens": true,
+	"showShadow": false,
+	"layoutRefH": 556.0,
+	"bgChroma": false,
+	"dotColor": {
+		"value": [
+			255, 
+			255, 
+			255, 
+			255
+		],
+		"class": "org.polyfrost.compose.render.PolyColor"
+	},
+	"customScale": 1.7656251,
+	"relativeY": 0.0,
+	"shadowChroma": false,
+	"relativeX": 63.5,
+	"section": {
+		"class": "org.polyfrost.oneconfig.api.hud.v1.Section",
+		"value": "TopRight"
+	},
+	"anchorOffsetY": 0.0,
+	"anchorOffsetX": 0.0,
+	"showBackground": true,
+	"showKey": -1,
+	"locked": false,
+	"shadowColor": 1073741824,
+	"dotRadius": 5.5,
+	"middleDotRadius": 5.0,
+	"anchorTargetId": "",
+	"textAlign": 1,
+	"snakeThickness": 5.0,
+	"drawMiddleDot": true,
+	"snakeHeadColor": {
+		"value": [
+			85, 
+			255, 
+			255, 
+			255
+		],
+		"class": "org.polyfrost.compose.render.PolyColor"
+	},
+	"snakeHeadRadius": 4.5,
+	"staticWidth": true,
+	"snakeMs": 750.0,
+	"textColor": -1,
+	"bgChromaSpeed": 1.0,
+	"layoutRefW": 960.0,
+	"textUnderline": false,
+	"padBottom": 0.0,
+	"sensitivity": 0.2,
+	"alignment": {
+		"class": "org.polyfrost.compose.layout.PolyAlign",
+		"value": "Center"
+	},
+	"fullShadow": false,
+	"dotType": 0,
+	"toggleKey": -1,
+	"shadowOffsetX": 2.0,
+	"staticW": 48.0,
+	"shadowOffsetY": 2.0,
+	"hidden": true,
+	"anchorPoint": {
+		"class": "org.polyfrost.oneconfig.api.hud.v1.HudAnchor",
+		"value": "TopLeft"
+	},
+	"selfAnchorPoint": {
+		"class": "org.polyfrost.oneconfig.api.hud.v1.HudAnchor",
+		"value": "Auto"
+	},
+	"showInChat": true,
+	"keepBgWhenHidden": false,
+	"scale": 30.0,
+	"caseType": 0,
+	"posSchema": 1,
+	"padRight": 0.0,
+	"bgColor": -2147483648,
+	"drawSnakeHead": true,
+	"textWeight": {
+		"class": "org.polyfrost.oneconfig.api.hud.v1.Weight",
+		"value": "Regular"
+	},
+	"padLeft": 0.0,
+	"mergeBackground": true,
+	"padTop": 0.0,
+	"showInF3": true,
+	"showInTab": true,
+	"textChroma": false,
+	"textScale": 1.0,
+	"useGuiScale": true,
+	"shadowChromaSpeed": 1.0,
+	"growthAnchor": {
+		"class": "org.polyfrost.oneconfig.api.hud.v1.HudAnchor",
+		"value": "Auto"
+	},
+	"fixedGuiScale": 2.0,
+	"staticH": 48.0,
+	"textChromaSpeed": 1.0,
+	"textItalic": false,
+	"textBold": false,
+	"hudClass": "org.polyfrost.evergreenhud.client.hud.mouse.MouseStrokesHud",
+	"mergeDiagonally": false,
+	"font": {
+		"class": "org.polyfrost.oneconfig.api.hud.v1.Font",
+		"value": "Minecraft"
+	},
+	"bgRadius": 4.0
+}

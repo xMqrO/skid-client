@@ -1,0 +1,153 @@
+﻿invertYMouse:false
+mouseSensitivity:0.23943663
+fov:0.5
+gamma:0.58
+saturation:0.0
+renderDistance:8
+guiScale:2
+particles:0
+bobView:false
+anaglyph3d:false
+maxFps:260
+fboEnable:true
+difficulty:1
+fancyGraphics:false
+ao:0
+renderClouds:false
+resourcePacks:["!   Â§9Badlion Â§6[Â§932xÂ§6]Â§8.zip"]
+incompatibleResourcePacks:[]
+lastServer:
+lang:en_GB
+chatVisibility:0
+chatColors:true
+chatLinks:true
+chatLinksPrompt:true
+chatOpacity:1.0
+snooperEnabled:false
+fullscreen:false
+enableVsync:false
+oneconfig_legacy_resourcePacks:["!               §bSurf §3[§f16x§3]§8.zip"]
+oneconfig_legacy_incompatibleResourcePacks:[]
+hideServerAddress:false
+advancedItemTooltips:false
+pauseOnLostFocus:true
+touchscreen:false
+overrideWidth:0
+overrideHeight:0
+heldItemTooltips:true
+chatHeightFocused:1.0
+chatHeightUnfocused:0.44366196
+chatScale:1.0
+chatWidth:1.0
+showInventoryAchievementHint:false
+mipmapLevels:0
+streamBytesPerPixel:0.5
+streamMicVolume:1.0
+streamSystemVolume:1.0
+streamKbps:0.5412844
+streamFps:0.31690142
+streamCompression:1
+streamSendMetadata:true
+streamPreferredServer:
+streamChatEnabled:0
+streamChatUserFilter:0
+streamMicToggleBehavior:0
+forceUnicodeFont:false
+allowBlockAlternatives:true
+reducedDebugInfo:false
+useNativeTransport:true
+entityShadows:false
+realmsNotifications:true
+key_key.attack:-100
+key_key.use:-99
+key_key.forward:17
+key_key.left:30
+key_key.back:31
+key_key.right:32
+key_key.jump:57
+key_key.sneak:42
+key_key.sprint:0
+key_key.drop:16
+key_key.inventory:18
+key_key.chat:20
+key_key.playerlist:15
+key_key.pickItem:-98
+key_key.command:52
+key_key.screenshot:60
+key_key.togglePerspective:46
+key_key.smoothCamera:0
+key_key.fullscreen:87
+key_key.spectatorOutlines:0
+key_key.hotbar.1:2
+key_key.hotbar.2:3
+key_key.hotbar.3:4
+key_key.hotbar.4:5
+key_key.hotbar.5:6
+key_key.hotbar.6:7
+key_key.hotbar.7:8
+key_key.hotbar.8:9
+key_key.hotbar.9:19
+key_key.betterhurtcam.toggle:66
+key_key.betterhurtcam.plus:65
+key_key.betterhurtcam.minus:64
+key_key.tooltipscroll.moveUp:0
+key_key.tooltipscroll.moveDown:0
+key_key.tooltipscroll.reset:0
+key_key.tooltipscroll.horizontal:0
+key_Open Mod Configuration:43
+key_Reload Mod:207
+key_Drop Stack Modifier:0
+key_Hide Screen:59
+key_Custom F3:61
+key_Clear Vanilla Shaders:62
+soundDevice:""
+directionalAudio:false
+showSubtitles:false
+soundCategory_master:1.0
+soundCategory_music:0.0
+soundCategory_record:1.0
+soundCategory_weather:1.0
+soundCategory_block:1.0
+soundCategory_hostile:1.0
+soundCategory_neutral:1.0
+soundCategory_player:1.0
+soundCategory_ambient:1.0
+modelPart_cape:true
+modelPart_jacket:true
+modelPart_left_sleeve:true
+modelPart_right_sleeve:true
+modelPart_left_pants_leg:true
+modelPart_right_pants_leg:true
+modelPart_hat:true
+key_QuickJoin: Open Search:0
+key_key.raveninjection.gui:54
+key_key.sprintbridge.hold:58
+key_key.sprintbridge.unbraked:47
+key_key.sprintbridge.flat:49
+key_key.sprintbridge.clutch_hh:0
+key_key.sprintbridge.turn_direction:27
+key_key.sprintbridge.blocks_changer:0
+key_key.sprintbridge.classic_style:26
+key_key.sprintbridge.open_settings:54
+key_key.sprintbridge.queue_miss:36
+key_key.sprintbridge.clutch_save:46
+key_key.streamStartStop:64
+key_key.streamPauseUnpause:65
+key_key.streamCommercial:0
+key_key.streamToggleMic:0
+invertYMouse:false
+key_key.sprintbridge.dao:48
+key_key.dynamic_fps.toggle_forced:0
+key_key.dynamic_fps.toggle_disabled:0
+key_Open luka module menu:54
+key_Toggle FPS profiler:0
+key_Open luka cosmetics:0
+key_Look around without turning:0
+key_Time Changer - push clock ahead:0
+key_Time Changer - pull clock back:0
+key_Flip hitboxes:0
+key_Toggle enchant glint:0
+key_Zoom: step back:0
+key_Open friends:0
+key_Snaplook:0
+key_Toggle HurtCam:0

@@ -1,0 +1,110 @@
+{
+	"showInScreens": true,
+	"showShadow": false,
+	"layoutRefH": 556.0,
+	"bgChroma": false,
+	"customScale": 1.0,
+	"relativeY": 10.0,
+	"shadowChroma": false,
+	"relativeX": 10.0,
+	"section": {
+		"class": "org.polyfrost.oneconfig.api.hud.v1.Section",
+		"value": "TopLeft"
+	},
+	"anchorOffsetY": 0.0,
+	"anchorOffsetX": 0.0,
+	"showBackground": true,
+	"showKey": -1,
+	"locked": false,
+	"shadowColor": 1073741824,
+	"showSelf": true,
+	"showMutedIcon": true,
+	"showDeafenedIcon": true,
+	"anchorTargetId": "",
+	"styleMigrated": true,
+	"textAlign": 0,
+	"staticWidth": false,
+	"textColor": -1,
+	"bgChromaSpeed": 1.0,
+	"layoutRefW": 960.0,
+	"textUnderline": false,
+	"layoutMode": 0,
+	"padBottom": 4.0,
+	"alignment": {
+		"class": "org.polyfrost.compose.layout.PolyAlign",
+		"value": "TopLeft"
+	},
+	"fullShadow": false,
+	"toggleKey": -1,
+	"shadowOffsetX": 2.0,
+	"staticW": 200.0,
+	"shadowOffsetY": 2.0,
+	"hidden": false,
+	"anchorPoint": {
+		"class": "org.polyfrost.oneconfig.api.hud.v1.HudAnchor",
+		"value": "TopLeft"
+	},
+	"selfAnchorPoint": {
+		"class": "org.polyfrost.oneconfig.api.hud.v1.HudAnchor",
+		"value": "Auto"
+	},
+	"showInChat": true,
+	"keepBgWhenHidden": false,
+	"caseType": 0,
+	"posSchema": 1,
+	"padRight": 4.0,
+	"spacing": 2.0,
+	"showHeads": true,
+	"bgColor": -2147483648,
+	"textWeight": {
+		"class": "org.polyfrost.oneconfig.api.hud.v1.Weight",
+		"value": "Regular"
+	},
+	"membersMode": 0,
+	"showNames": true,
+	"speakingColor": {
+		"value": [
+			35, 
+			154, 
+			96, 
+			255
+		],
+		"class": "org.polyfrost.compose.render.PolyColor"
+	},
+	"padLeft": 4.0,
+	"mergeBackground": true,
+	"padTop": 4.0,
+	"showInF3": true,
+	"showInTab": true,
+	"textChroma": false,
+	"textScale": 1.0,
+	"useGuiScale": true,
+	"hideWhenAlone": false,
+	"shadowChromaSpeed": 1.0,
+	"growthAnchor": {
+		"class": "org.polyfrost.oneconfig.api.hud.v1.HudAnchor",
+		"value": "Auto"
+	},
+	"fixedGuiScale": 1.0,
+	"staticH": 48.0,
+	"textChromaSpeed": 1.0,
+	"textItalic": false,
+	"textBold": false,
+	"iconColor": {
+		"value": [
+			255, 
+			90, 
+			90, 
+			255
+		],
+		"class": "org.polyfrost.compose.render.PolyColor"
+	},
+	"hudClass": "org.polyfrost.polyplus.client.party.PartyVoiceHud",
+	"mergeDiagonally": false,
+	"headSize": 12.0,
+	"font": {
+		"class": "org.polyfrost.oneconfig.api.hud.v1.Font",
+		"value": "Minecraft"
+	},
+	"bgRadius": 4.0
+}

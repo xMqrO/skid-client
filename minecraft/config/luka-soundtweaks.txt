@@ -1,0 +1,11 @@
+# luka Sounds - volume rules for single sounds (Mods > Sounds writes them here too)
+#
+# Write one rule per line, as  sound.name=percent  (0 is silent, 100 unchanged, 200 the loudest).
+# A name that ends in * covers every sound whose name begins with the text before it.
+# Rules win over the sliders in the menu. A full name wins over a * rule, and a longer * rule over a
+# shorter one. Lines starting with # are ignored. Changes are read a few seconds after saving.
+#
+# Examples (remove the # in front to use one):
+# random.levelup=40
+# mob.zombie.*=0
+# note.*=150%

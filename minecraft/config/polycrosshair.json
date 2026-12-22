@@ -1,0 +1,275 @@
+{
+	"normal_outline": {
+		"color": {
+			"value": [
+				0, 
+				0, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"thickness": 0.5,
+		"enabled": false
+	},
+	"enemy_blending": {
+		"enabled": true,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		}
+	},
+	"normal_enabled": true,
+	"friendly_grid_size": 1,
+	"debug_crosshair_display_mode": 1,
+	"debug_crosshair_enabled": false,
+	"friendly_rotation": 0.0,
+	"debug_crosshair_axis_width": 2.0,
+	"normal_spectator": false,
+	"normal_scale": {
+		"scale": 2.0,
+		"enabled": false,
+		"smooth": false
+	},
+	"friendly_resize_stretch": true,
+	"friendly_health": {
+		"color": {
+			"value": [
+				255, 
+				60, 
+				60, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"enabled": false,
+		"threshold": 6.0
+	},
+	"debug_crosshair_perspective": true,
+	"debug_crosshair_hide_crosshair": true,
+	"vanilla_spectator": false,
+	"friendly_bow": {
+		"enabled": false,
+		"animation_scale": 3.0
+	},
+	"vanilla_enabled": true,
+	"normal_blending": {
+		"enabled": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		}
+	},
+	"enemy_rotation": 0.0,
+	"debug_crosshair_outline_width": 4.0,
+	"friendly_outline": {
+		"color": {
+			"value": [
+				0, 
+				0, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"thickness": 0.5,
+		"enabled": false
+	},
+	"normal_health": {
+		"color": {
+			"value": [
+				255, 
+				60, 
+				60, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"enabled": false,
+		"threshold": 6.0
+	},
+	"friendly_enabled": false,
+	"friendly_circles": "",
+	"vanilla_centered": true,
+	"enemy_grid_size": 1,
+	"normal_grid_size": 1,
+	"friendly_scale": {
+		"scale": 2.0,
+		"enabled": false,
+		"smooth": false
+	},
+	"favorites": "iVBORw0KGgoAAAANSUhEUgAAAA8AAAAPCAYAAAA71pVKAAAAGklEQVR4XmNgGAWDBPwHIzIATCPFBoyCwQAAQhkH+S1LQcsAAAAASUVORK5CYII=,iVBORw0KGgoAAAANSUhEUgAAAA8AAAAPCAYAAAA71pVKAAAAJ0lEQVR4XmNgGAXUA//BiAwA0gjD6HJ4AbImigwgWSMMkK1xFGAHAL8lF+nvik9tAAAAAElFTkSuQmCC",
+	"enemy_third_person": true,
+	"pen_color": -65536,
+	"normal_rotation": 0.0,
+	"friendly_image": "iVBORw0KGgoAAAANSUhEUgAAAA8AAAAPCAYAAAA71pVKAAAAGUlEQVR42mNgGH7gPxAMd83/iQCjATYkAQAXJEO9Ljp2dQAAAABJRU5ErkJggg==",
+	"enemy_scale": {
+		"scale": 2.0,
+		"enabled": false,
+		"smooth": false
+	},
+	"enabled": true,
+	"normal_circles": "",
+	"vanilla_blending": {
+		"enabled": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		}
+	},
+	"friendly_blending": {
+		"enabled": true,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		}
+	},
+	"normal_third_person": true,
+	"enemy_resize_stretch": true,
+	"vanilla_scale": {
+		"enabled": false,
+		"scale": 2.0
+	},
+	"enemy_spectator": false,
+	"friendly_spectator": false,
+	"normal_bow": {
+		"enabled": false,
+		"animation_scale": 3.0
+	},
+	"normal_image": "iVBORw0KGgoAAAANSUhEUgAAAA8AAAAPCAYAAAA71pVKAAAAJ0lEQVR4XmNgGAXUA//BiAwA0gjD6HJ4AbImigwgWSMMkK1xFGAHAL8lF+nvik9tAAAAAElFTkSuQmCC",
+	"debug_crosshair_third_person": false,
+	"debug_crosshair_x": {
+		"length": 10.0,
+		"outline": true,
+		"color": {
+			"value": [
+				255, 
+				0, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"enabled": true,
+		"outline_color": {
+			"value": [
+				0, 
+				0, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		}
+	},
+	"vanilla_color": {
+		"value": [
+			250, 
+			5, 
+			5, 
+			255
+		],
+		"class": "org.polyfrost.compose.render.PolyColor"
+	},
+	"enemy_circles": "",
+	"enemy_outline": {
+		"color": {
+			"value": [
+				0, 
+				0, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"thickness": 0.5,
+		"enabled": false
+	},
+	"enemy_image": "iVBORw0KGgoAAAANSUhEUgAAAA8AAAAPCAYAAAA71pVKAAAAGUlEQVR42mNgGH7gPxAMd83/iQCjATYkAQAXJEO9Ljp2dQAAAABJRU5ErkJggg==",
+	"enemy_enabled": false,
+	"friendly_third_person": true,
+	"enemy_health": {
+		"color": {
+			"value": [
+				255, 
+				60, 
+				60, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"enabled": false,
+		"threshold": 6.0
+	},
+	"normal_resize_stretch": true,
+	"debug_crosshair_y": {
+		"length": 10.0,
+		"outline": true,
+		"color": {
+			"value": [
+				0, 
+				255, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"enabled": true,
+		"outline_color": {
+			"value": [
+				0, 
+				0, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		}
+	},
+	"debug_crosshair_z": {
+		"length": 10.0,
+		"outline": true,
+		"color": {
+			"value": [
+				127, 
+				127, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"enabled": true,
+		"outline_color": {
+			"value": [
+				0, 
+				0, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		}
+	},
+	"vanilla_third_person": true,
+	"enemy_bow": {
+		"enabled": false,
+		"animation_scale": 3.0
+	}
+}

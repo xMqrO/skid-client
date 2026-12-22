@@ -1,0 +1,35 @@
+# Runtime and generated data
+.git/
+standalone-runtime/
+natives/
+minecraft/logs/
+minecraft/**/logs/
+minecraft/crash-reports/
+minecraft/hs_err_pid*.log
+minecraft/.fabric/
+minecraft/.cache/
+minecraft/**/.fabric/
+minecraft/.ichor/
+minecraft/.ocupdater/
+minecraft/.optifine/
+minecraft/RavenInjection/compiler-cache/
+minecraft/saves/
+minecraft/**/saves/
+minecraft/purescale_natives/
+minecraft/polyplus/
+minecraft/Users*/
+logs/
+
+# Large/user-specific content
+minecraft/resourcepacks/
+minecraft/shaderpacks/
+minecraft/screenshots/
+minecraft/saves/
+
+# Local rollback material and temporary launch data
+fps-backup/
+speedtelly-backup/
+*.tmp
+*.bak
+*.lnk
+

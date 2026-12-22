@@ -1,0 +1,19 @@
+{
+	"pingMarkerScale": 100.0,
+	"partySceneSharing": {
+		"class": "org.polyfrost.polyplus.client.party.SceneSharing",
+		"value": "ASK"
+	},
+	"migratedFromSplitConfigs": false,
+	"partyShareServer": true,
+	"pingsSound": true,
+	"partySceneConsents": "",
+	"partyKeepOwnBackdrop": false,
+	"partyPlayTogetherJoin": true,
+	"pingsEnabled": true,
+	"partyHostJoin": {
+		"class": "org.polyfrost.polyplus.client.party.HostJoinPolicy",
+		"value": "ASK"
+	},
+	"pingsShowOthers": true
+}

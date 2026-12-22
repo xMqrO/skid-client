@@ -1,0 +1,198 @@
+{
+	"droppedItem": {
+		"strokeTwoColor": {
+			"value": [
+				128, 
+				64, 
+				204, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"scale": 1.0,
+		"strokeOneColor": {
+			"value": [
+				128, 
+				64, 
+				204, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"glintColor": {
+			"value": [
+				128, 
+				64, 
+				204, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"strokeRotTwo": 10.0,
+		"speed": 1.0,
+		"strokeRotOne": -50.0,
+		"individualStrokes": false
+	},
+	"armorColor": {
+		"value": [
+			128, 
+			64, 
+			204, 
+			255
+		],
+		"class": "org.polyfrost.compose.render.PolyColor"
+	},
+	"globalColor": {
+		"value": [
+			128, 
+			64, 
+			204, 
+			255
+		],
+		"class": "org.polyfrost.compose.render.PolyColor"
+	},
+	"enabled": true,
+	"potionGlint": false,
+	"potionGlintForeground": false,
+	"potionGlintOpaque": false,
+	"heldItem": {
+		"strokeTwoColor": {
+			"value": [
+				128, 
+				64, 
+				204, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"scale": 1.0,
+		"strokeOneColor": {
+			"value": [
+				128, 
+				64, 
+				204, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"glintColor": {
+			"value": [
+				128, 
+				64, 
+				204, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"strokeRotTwo": 10.0,
+		"speed": 1.0,
+		"strokeRotOne": -50.0,
+		"individualStrokes": false
+	},
+	"shinyPots": {
+		"strokeTwoColor": {
+			"value": [
+				128, 
+				64, 
+				204, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"scale": 1.0,
+		"strokeOneColor": {
+			"value": [
+				128, 
+				64, 
+				204, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"glintColor": {
+			"value": [
+				128, 
+				64, 
+				204, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"strokeRotTwo": 10.0,
+		"speed": 1.0,
+		"strokeRotOne": -50.0,
+		"individualStrokes": false
+	},
+	"armorGlintToggle": false,
+	"framedItem": {
+		"strokeTwoColor": {
+			"value": [
+				128, 
+				64, 
+				204, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"scale": 1.0,
+		"strokeOneColor": {
+			"value": [
+				128, 
+				64, 
+				204, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"glintColor": {
+			"value": [
+				128, 
+				64, 
+				204, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"strokeRotTwo": 10.0,
+		"speed": 1.0,
+		"strokeRotOne": -50.0,
+		"individualStrokes": false
+	},
+	"potionGlintBackground": false,
+	"potionGlintSize": false,
+	"potionBasedColor": false,
+	"guiItem": {
+		"strokeTwoColor": {
+			"value": [
+				128, 
+				64, 
+				204, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"scale": 1.0,
+		"strokeOneColor": {
+			"value": [
+				128, 
+				64, 
+				204, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"glintColor": {
+			"value": [
+				128, 
+				64, 
+				204, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"strokeRotTwo": 10.0,
+		"speed": 1.0,
+		"strokeRotOne": -50.0,
+		"individualStrokes": false
+	}
+}

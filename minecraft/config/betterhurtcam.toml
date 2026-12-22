@@ -1,0 +1,6 @@
+heartBlink = true
+configVersion = 1
+multiplier = 1.0
+oldTypeIn18 = true
+type = "YAW_BASED"
+enabled = true

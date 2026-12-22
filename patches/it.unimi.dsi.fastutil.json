@@ -1,0 +1,13 @@
+{
+    "formatVersion": 1,
+    "libraries": [
+        {
+            "name": "it.unimi.dsi:fastutil:8.5.9",
+            "url": "https://meta.polyfrost.org/maven/"
+        }
+    ],
+    "name": "fastutil",
+    "type": "release",
+    "uid": "it.unimi.dsi.fastutil",
+    "version": "8.5.9"
+}

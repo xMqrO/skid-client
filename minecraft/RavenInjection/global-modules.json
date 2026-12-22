@@ -1,0 +1,19 @@
+{
+  "modules": [
+    {
+      "name": "ProtocolChanger",
+      "enabled": false,
+      "hidden": false,
+      "keybind": 0,
+      "Version": "26.3",
+      "Engine": "In-client",
+      "Local port": 25568.0,
+      "Auto-start proxy": true,
+      "ViaProxy jar": "",
+      "Java path": "",
+      "CLI flags": "cli --bind-address 127.0.0.1:{bind_port} --target-address {target_ip}:{target_port} --target-version {version} --fake-accept-resource-packs true",
+      "Unblock domains": "6b6t.org, 10b10t.org, 6b6t.cc, 6b6t.me, 7b7t.me, 8b8t.org, 8b8t.xyz, alacity.net, anarchypvp.pw, l2x9.org, simpleanarchy.org, arch.mc",
+      "VPN proxy": ""
+    }
+  ]
+}

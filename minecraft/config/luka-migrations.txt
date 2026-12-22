@@ -1,0 +1,2 @@
+server-cooldowns-off
+detail-distances-follow-players

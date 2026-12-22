@@ -1,0 +1,16 @@
+{
+	"submerged": 100.0,
+	"sprint": 100.0,
+	"sprintFov": 80.0,
+	"aimingFov": 60.0,
+	"enabled": true,
+	"speed": 100.0,
+	"submergedFov": 60.0,
+	"freezing": 100.0,
+	"freezingFov": 60.0,
+	"absolute": false,
+	"flying": 100.0,
+	"aiming": 100.0,
+	"speedFov": 85.0,
+	"flyingFov": 77.0
+}

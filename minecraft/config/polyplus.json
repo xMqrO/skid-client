@@ -1,0 +1,106 @@
+{
+	"emoteWheelKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind"
+	},
+	"jvmAdviceShownAt": 1794174994793,
+	"voiceInputMode": {
+		"class": "org.polyfrost.polyplus.client.party.VoiceInputMode",
+		"value": "VOICE_ACTIVITY"
+	},
+	"vanillaOfferDismissed": true,
+	"voiceOutputVolume": 100.0,
+	"onboardingSkinLayers": false,
+	"onboardingWaveyCapesSettled": true,
+	"onboardingGamma": 100.0,
+	"apiUrl": {
+		"class": "org.polyfrost.polyplus.BackendUrl",
+		"value": "PRODUCTION"
+	},
+	"voiceOutputDevice": "",
+	"onboardingLightTheme": false,
+	"onboardingSkinLayersSettled": true,
+	"pingKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind"
+	},
+	"onboardingPolyBlurApplied": true,
+	"onboardingToggleSprint": true,
+	"onboardingCompleted": true,
+	"voiceNoticeAccepted": false,
+	"onboardingShieldHeightSettled": true,
+	"onboardingDynamicLightsSettled": true,
+	"onboardingHorseOpacity": 100.0,
+	"alphabeticalModOrder": false,
+	"brandedStartup": true,
+	"onboardingBetterGrassSettled": true,
+	"voiceJavaSound": false,
+	"voiceActivityThreshold": 50.0,
+	"showChatEmoji": true,
+	"onboardingShieldHeight": 0.0,
+	"onboardingGammaSettled": true,
+	"voiceProximityRange": 48.0,
+	"animatiumItemPositionReset": true,
+	"toggleMuteKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind"
+	},
+	"replacePauseLanButton": true,
+	"onboardingFeaturesApplied": true,
+	"adaptiveBlurApplied": true,
+	"ramAdviceNotifications": false,
+	"onboardingGuidesShown": 18,
+	"onboardingWaveyCapes": false,
+	"voiceHideIp": true,
+	"voiceMemberVolumes": "",
+	"onboardingGammaToggled": 1500.0,
+	"onboardingBlockHighlightConfig": "{\"enableModRendering\":true,\"drawVanillaOutline\":false,\"primary\":{\"enabled\":true,\"color\":{\"col1\":-16777216,\"col2\":-16777216,\"alpha\":0,\"rainbowSettings\":{\"enabled\":false,\"secondaryEnabled\":null,\"delay\":250,\"saturation\":1.0,\"brightness\":1.0,\"speed\":5.0}},\"lineWidth\":4.0,\"lineDepthTest\":\"NORMAL\",\"lineExpandBlocks\":0.0,\"lineExpandPercentage\":1.0,\"outlineType\":\"AIR_EXPOSED\",\"shapeStyle\":\"COLLISION_SHAPE\",\"cutFromCenter\":0.0,\"cutFromCorner\":0.0,\"innerThicknessMult\":1.0,\"outerThicknessMult\":1.0},\"secondary\":{\"enabled\":false,\"color\":{\"col1\":-1,\"col2\":-16777216,\"alpha\":255,\"rainbowSettings\":{\"enabled\":false,\"secondaryEnabled\":null,\"delay\":250,\"saturation\":1.0,\"brightness\":1.0,\"speed\":5.0}},\"lineWidth\":5.0,\"lineDepthTest\":\"NORMAL\",\"lineExpandBlocks\":0.0,\"lineExpandPercentage\":1.0,\"outlineType\":\"AIR_EXPOSED\",\"shapeStyle\":\"CLASSIC_BOX\",\"cutFromCenter\":0.0,\"cutFromCorner\":0.0,\"innerThicknessMult\":1.0,\"outerThicknessMult\":1.0},\"tertiary\":{\"enabled\":false,\"color\":{\"col1\":-1,\"col2\":-16777216,\"alpha\":255,\"rainbowSettings\":{\"enabled\":false,\"secondaryEnabled\":null,\"delay\":250,\"saturation\":1.0,\"brightness\":1.0,\"speed\":5.0}},\"lineWidth\":5.0,\"lineDepthTest\":\"NORMAL\",\"lineExpandBlocks\":0.0,\"lineExpandPercentage\":1.0,\"outlineType\":\"AIR_EXPOSED\",\"shapeStyle\":\"CLASSIC_BOX\",\"cutFromCenter\":0.0,\"cutFromCorner\":0.0,\"innerThicknessMult\":1.0,\"outerThicknessMult\":1.0},\"fillEnabled\":true,\"fillCol\":{\"col1\":-1,\"col2\":-1,\"alpha\":125,\"rainbowSettings\":{\"enabled\":false,\"secondaryEnabled\":null,\"delay\":250,\"saturation\":1.0,\"brightness\":1.0,\"speed\":5.0}},\"fillType\":\"ALL\",\"fillExpandBlocks\":0.0,\"fillExpandPercent\":1.0,\"fillDepthTest\":\"NORMAL\",\"doEasing\":false,\"easeSpeed\":20.0,\"improvedEasing\":false,\"fadeIn\":false,\"fadeInSpeed\":15.0,\"fadeOut\":false,\"fadeOutSpeed\":15.0,\"scale\":false,\"scaleSpeed\":15.0,\"animateLineThickness\":false,\"lineThicknessAnimationSpeed\":15.0,\"crystalHelper\":false,\"crystalHelperLineColor\":-65536,\"crystalHelperFillColor\":-65536,\"connectedBlocks\":true,\"updateWhenUnfocused\":false,\"allowEntities\":false,\"allowLiquids\":false,\"onlyWhenHoldingAppropriate\":false,\"onlySourceBlocks\":false,\"rotations\":false,\"rotationSpeed\":20.0,\"showWhenNoHud\":false,\"showWhenNoInteraction\":false}",
+	"joinLeaveVoiceKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind"
+	},
+	"defaultSettingsApplied": false,
+	"itemPhysicDefaultApplied": true,
+	"onboardingFireOverlayHeight": -0.012863308191299438,
+	"onboardingFireOverlayOpacity": 89.9511,
+	"acceptedLegalTerms": true,
+	"onboardingModSettingsVersion": 6,
+	"onboardingMotionBlurMode": 0,
+	"socialsMenuKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind",
+		"keyCodes": [
+			"key.keyboard.p"
+		],
+		"mods": 1
+	},
+	"toggleDeafenKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind"
+	},
+	"voiceLinuxRtc": false,
+	"appliedDefaults": "vanilla-options,unbind:Open Mod Configuration,unbind:Reload Mod,better-screens,confirm-disconnect,custom-block-highlight,item-physic-lite,custom-block-highlight-stale-onboarding",
+	"onboardingDynamicLightsMode": 0,
+	"onboardingBlockHighlightSettled": true,
+	"onboardingSprintApplied": true,
+	"onboardingMotionBlur": 3,
+	"wardrobeKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind"
+	},
+	"showPolyPlusIndicator": true,
+	"disableNarratorWhileMuted": true,
+	"voiceInputVolume": 100.0,
+	"modOrderSeed": "239252252",
+	"voiceMemberMutes": "",
+	"badModWarnings": true,
+	"onboardingGammaSmooth": false,
+	"pylonRawInput": true,
+	"voiceEnabled": false,
+	"onboardingBetterGrassMode": 0,
+	"autoRefreshSession": false,
+	"dynamicFov": false,
+	"voiceInputDevice": "",
+	"onboardingGuiScale": 2,
+	"onboardingFireOverlaySettled": true,
+	"onboardingUiStyle": 0,
+	"ignoredBadMods": "",
+	"onboardingMountOpacitySettled": true,
+	"voiceAutoJoin": false,
+	"voicePushToTalkKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind"
+	}
+}

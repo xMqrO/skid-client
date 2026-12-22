@@ -1,0 +1,19 @@
+{
+	"reserved:overwritten": {
+		"replacePauseLanButton": {}
+	},
+	"migratedFromSplitConfigs": true,
+	"pauseWidgetPanels": "",
+	"flatPausePlayerPreview": true,
+	"compactPauseMenuPanel": false,
+	"pausePerformanceWidget": true,
+	"pauseWidgets": "",
+	"pauseRecordingWidget": true,
+	"pauseSceneWidget": true,
+	"pauseScreenStyle": {
+		"class": "org.polyfrost.polyplus.client.gui.pausescreen.PauseScreenStyle",
+		"value": "STEP_BACK_FLAT"
+	},
+	"vanillaPausePlayerPanel": false,
+	"replacePauseLanButton": true
+}

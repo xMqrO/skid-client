@@ -1,0 +1,9 @@
+{
+	"config": "Exploint",
+	"version": 0,
+	"options": {
+		"packets": {
+			"allowDemoScreen": false
+		}
+	}
+}

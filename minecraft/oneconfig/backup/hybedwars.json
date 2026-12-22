@@ -1,0 +1,17 @@
+{
+	"debugModeEnabled": false,
+	"heightOverlayOpacity": 67,
+	"debugModeHeight": 100,
+	"blockNotifySound": 0,
+	"heightOverlay": true,
+	"hideArmor": false,
+	"teammateDeathSoundType": 1,
+	"disableNotifyMiningFatigueSkyblock": true,
+	"middleClickInBedwarsShop": true,
+	"hardcoreHearts": true,
+	"notifyMiningFatigue": true,
+	"blockNumber": 10,
+	"blockNotify": false,
+	"teammateDeathSound": false,
+	"coloredBeds": true
+}

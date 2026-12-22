@@ -1,0 +1,47 @@
+{
+	"exploint": {
+		"path:packets/allowdemoscreen": false
+	},
+	"tooltipscroll": {
+		"path:category.tooltipscroll.general/entry.tooltipscroll.invertxscroll": false,
+		"path:category.tooltipscroll.general/entry.tooltipscroll.scrollspeedkeys": 5,
+		"path:category.tooltipscroll.general/entry.tooltipscroll.smoothness": 0.25,
+		"path:category.tooltipscroll.general/entry.tooltipscroll.resetonunlock": true,
+		"path:category.tooltipscroll.general/entry.tooltipscroll.canscroll": true,
+		"path:category.tooltipscroll.general/entry.tooltipscroll.scrollspeed": 10,
+		"path:category.tooltipscroll.general/entry.tooltipscroll.matrix_compatibility": false,
+		"path:category.tooltipscroll.general/entry.tooltipscroll.usewasd": false,
+		"path:category.tooltipscroll.general/entry.tooltipscroll.uselshift": true,
+		"path:category.tooltipscroll.general/entry.tooltipscroll.startontop": false,
+		"path:category.tooltipscroll.general/entry.tooltipscroll.invertyscroll": false
+	},
+	"legacy_skin_layers": {
+		"path:layers/hat": false,
+		"path:rendering/fast_render": true,
+		"path:layers/jacket": false,
+		"path:scaling/body_voxel_width": 1.8500001,
+		"path:scaling/head_voxel_size": 0.98000014,
+		"path:skulls/skull_voxel_size": 1.1,
+		"path:scaling/first_person_scaling": 1.1,
+		"path:scaling/base_voxel_size": 0.54999983,
+		"path:rendering/render_distance": 14,
+		"path:skulls/skulls": true,
+		"path:compatibility/iris_compatibility_mode": false,
+		"path:layers/left_pants_leg": false,
+		"path:layers/left_sleeve": false,
+		"path:compatibility/compatibility_mode": true,
+		"path:layers/right_pants_leg": false,
+		"path:compatibility/sodium_workaround": false,
+		"path:layers/right_sleeve": true,
+		"path:skulls/skull_items": true
+	},
+	"legacy_waveycapes": {
+		"path:movement/gravity": 24,
+		"path:movement/strafe_multiplier": 16,
+		"path:movement/height_multiplier": 9
+	},
+	"itemphysiclite": {
+		"path:itemphysicconfig/toggle_mod": true,
+		"path:itemphysicconfig/falling_rotation_speed": 1.0
+	}
+}

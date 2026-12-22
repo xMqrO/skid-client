@@ -1,0 +1,643 @@
+{
+	"minecraft:spell_witch": {
+		"fadeStart": 0.5,
+		"colorMode": 0,
+		"customColor": false,
+		"fade": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"size": 1.0,
+		"enabled": true,
+		"multiplier": 1.0
+	},
+	"minecraft:explosion_large": {
+		"colorMode": 0,
+		"customColor": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"size": 1.0,
+		"enabled": true,
+		"multiplier": 1.0
+	},
+	"minecraft:spell_mob_ambient": {
+		"fadeStart": 0.5,
+		"colorMode": 0,
+		"customColor": false,
+		"fade": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"size": 1.0,
+		"enabled": true,
+		"multiplier": 1.0
+	},
+	"isCleanView": true,
+	"checkInvulnerable": false,
+	"isStaticParticleColor": false,
+	"minecraft:enchantment_table": {
+		"fadeStart": 0.5,
+		"colorMode": 0,
+		"customColor": false,
+		"fade": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"size": 1.0,
+		"enabled": true,
+		"multiplier": 1.0
+	},
+	"minecraft:portal": {
+		"fadeStart": 0.5,
+		"colorMode": 0,
+		"customColor": false,
+		"fade": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"size": 1.0,
+		"enabled": true,
+		"multiplier": 1.0
+	},
+	"minecraft:villager_angry": {
+		"fadeStart": 0.5,
+		"colorMode": 0,
+		"customColor": false,
+		"fade": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"size": 1.0,
+		"enabled": true,
+		"multiplier": 1.0
+	},
+	"minecraft:drip_water": {
+		"fadeStart": 0.5,
+		"colorMode": 0,
+		"customColor": false,
+		"fade": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"size": 1.0,
+		"enabled": true,
+		"multiplier": 1.0
+	},
+	"minecraft:redstone": {
+		"fadeStart": 0.5,
+		"colorMode": 0,
+		"customColor": false,
+		"fade": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"size": 1.0,
+		"enabled": true,
+		"multiplier": 1.0
+	},
+	"minecraft:flame": {
+		"fadeStart": 0.5,
+		"colorMode": 0,
+		"customColor": false,
+		"fade": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"size": 1.0,
+		"enabled": true,
+		"multiplier": 1.0
+	},
+	"minecraft:fireworks_spark": {
+		"colorMode": 0,
+		"customColor": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"size": 1.0,
+		"enabled": true,
+		"multiplier": 1.0
+	},
+	"alwaysSharp": false,
+	"minecraft:spell_instant": {
+		"fadeStart": 0.5,
+		"colorMode": 0,
+		"customColor": false,
+		"fade": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"size": 1.0,
+		"enabled": true,
+		"multiplier": 1.0
+	},
+	"minecraft:water_splash": {
+		"fadeStart": 0.5,
+		"colorMode": 0,
+		"customColor": false,
+		"fade": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"size": 1.0,
+		"enabled": true,
+		"multiplier": 1.0
+	},
+	"minecraft:explosion_normal": {
+		"colorMode": 0,
+		"customColor": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"size": 1.0,
+		"enabled": true,
+		"multiplier": 1.0
+	},
+	"minecraft:water_drop": {
+		"fadeStart": 0.5,
+		"colorMode": 0,
+		"customColor": false,
+		"fade": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"size": 1.0,
+		"enabled": true,
+		"multiplier": 1.0
+	},
+	"minecraft:water_bubble": {
+		"fadeStart": 0.5,
+		"colorMode": 0,
+		"customColor": false,
+		"fade": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"size": 1.0,
+		"enabled": true,
+		"multiplier": 1.0
+	},
+	"minecraft:item_crack": {
+		"fadeStart": 0.5,
+		"colorMode": 0,
+		"customColor": false,
+		"fade": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"size": 1.0,
+		"enabled": true,
+		"multiplier": 1.0
+	},
+	"minecraft:note": {
+		"fadeStart": 0.5,
+		"colorMode": 0,
+		"customColor": false,
+		"fade": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"size": 1.0,
+		"enabled": true,
+		"multiplier": 1.0
+	},
+	"minecraft:slime": {
+		"fadeStart": 0.5,
+		"colorMode": 0,
+		"customColor": false,
+		"fade": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"size": 1.0,
+		"enabled": true,
+		"multiplier": 1.0
+	},
+	"minecraft:suspended_depth": {
+		"fadeStart": 0.5,
+		"colorMode": 0,
+		"customColor": false,
+		"fade": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"size": 1.0,
+		"enabled": true,
+		"multiplier": 1.0
+	},
+	"minecraft:spell_mob": {
+		"fadeStart": 0.5,
+		"colorMode": 0,
+		"customColor": false,
+		"fade": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"size": 1.0,
+		"enabled": true,
+		"multiplier": 1.0
+	},
+	"minecraft:town_aura": {
+		"fadeStart": 0.5,
+		"colorMode": 0,
+		"customColor": false,
+		"fade": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"size": 1.0,
+		"enabled": true,
+		"multiplier": 1.0
+	},
+	"configVersion": 2,
+	"shieldSize": 1.4,
+	"minecraft:barrier": {
+		"fadeStart": 0.5,
+		"colorMode": 0,
+		"customColor": false,
+		"fade": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"size": 1.0,
+		"enabled": true,
+		"multiplier": 1.0
+	},
+	"minecraft:smoke_normal": {
+		"fadeStart": 0.5,
+		"colorMode": 0,
+		"customColor": false,
+		"fade": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"size": 1.0,
+		"enabled": true,
+		"multiplier": 1.0
+	},
+	"minecraft:block_crack": {
+		"fadeStart": 0.5,
+		"hideDigging": false,
+		"fade": false,
+		"hideRunning": false,
+		"hideMode": 1
+	},
+	"minecraft:water_wake": {
+		"fadeStart": 0.5,
+		"colorMode": 0,
+		"customColor": false,
+		"fade": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"size": 1.0,
+		"enabled": true,
+		"multiplier": 1.0
+	},
+	"minecraft:drip_lava": {
+		"fadeStart": 0.5,
+		"colorMode": 0,
+		"customColor": false,
+		"fade": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"size": 1.0,
+		"enabled": true,
+		"multiplier": 1.0
+	},
+	"minecraft:cloud": {
+		"fadeStart": 0.5,
+		"colorMode": 0,
+		"customColor": false,
+		"fade": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"size": 1.0,
+		"enabled": true,
+		"multiplier": 1.0
+	},
+	"particleShield": false,
+	"modEnabled": true,
+	"minecraft:lava": {
+		"fadeStart": 0.5,
+		"colorMode": 0,
+		"customColor": false,
+		"fade": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"size": 1.0,
+		"enabled": true,
+		"multiplier": 1.0
+	},
+	"minecraft:smoke_large": {
+		"fadeStart": 0.5,
+		"colorMode": 0,
+		"customColor": false,
+		"fade": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"size": 1.0,
+		"enabled": true,
+		"multiplier": 1.0
+	},
+	"minecraft:crit_magic": {
+		"fadeStart": 0.5,
+		"colorMode": 0,
+		"customColor": false,
+		"fade": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"size": 1.0,
+		"enabled": true,
+		"multiplier": 1.0
+	},
+	"minecraft:villager_happy": {
+		"fadeStart": 0.5,
+		"colorMode": 0,
+		"customColor": false,
+		"fade": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"size": 1.0,
+		"enabled": true,
+		"multiplier": 1.0
+	},
+	"minecraft:snowball": {
+		"fadeStart": 0.5,
+		"colorMode": 0,
+		"customColor": false,
+		"fade": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"size": 1.0,
+		"enabled": true,
+		"multiplier": 1.0
+	},
+	"alwaysCritical": false,
+	"minecraft:crit": {
+		"fadeStart": 0.5,
+		"colorMode": 0,
+		"customColor": false,
+		"fade": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"size": 1.0,
+		"enabled": true,
+		"multiplier": 1.0
+	},
+	"particleNoClip": false,
+	"minecraft:spell": {
+		"fadeStart": 0.5,
+		"colorMode": 0,
+		"customColor": false,
+		"fade": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"size": 1.0,
+		"enabled": true,
+		"multiplier": 1.0
+	},
+	"minecraft:heart": {
+		"fadeStart": 0.5,
+		"colorMode": 0,
+		"customColor": false,
+		"fade": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"size": 1.0,
+		"enabled": true,
+		"multiplier": 1.0
+	},
+	"minecraft:suspended": {
+		"fadeStart": 0.5,
+		"colorMode": 0,
+		"customColor": false,
+		"fade": false,
+		"color": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"size": 1.0,
+		"enabled": true,
+		"multiplier": 1.0
+	}
+}

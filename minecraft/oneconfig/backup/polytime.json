@@ -1,0 +1,22 @@
+{
+	"fastSpeed": 10.0,
+	"backwardKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.BindNotInScreen",
+		"keyCodes": [
+			"key.keyboard.left.bracket"
+		]
+	},
+	"fastTime": false,
+	"forwardKeyBind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.BindNotInScreen",
+		"keyCodes": [
+			"key.keyboard.right.bracket"
+		]
+	},
+	"isEnabled": false,
+	"isIrlTime": false,
+	"irlLunarPhases": false,
+	"time": 12.0,
+	"moonPhase": 0,
+	"keybindSpeed": 1.0
+}

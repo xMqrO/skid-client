@@ -1,0 +1,2 @@
+Toggle X-Ray=0
+Toggle Staff Nametags=0

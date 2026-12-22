@@ -1,0 +1,11 @@
+{
+  "key.sprintbridge.hold": 58,
+  "key.sprintbridge.unbraked": 47,
+  "key.sprintbridge.flat": 49,
+  "key.sprintbridge.clutch_hh": 0,
+  "key.sprintbridge.turn_direction": 27,
+  "key.sprintbridge.blocks_changer": 0,
+  "key.sprintbridge.classic_style": 26,
+  "key.sprintbridge.queue_miss": 36,
+  "key.sprintbridge.open_settings": 54
+}

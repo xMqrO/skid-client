@@ -1,0 +1,11 @@
+{
+	"strength": 4.0,
+	"handBlurStrength": 5.0,
+	"motionBlurSamples": 9.0,
+	"blurHand": true,
+	"isEnabled": false,
+	"velocityBuffer": true,
+	"blurType": 0,
+	"phosphorMode": 0,
+	"translationParallax": true
+}

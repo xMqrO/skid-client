@@ -1,0 +1,268 @@
+{
+	"itemScaleY": 1.0,
+	"blockingRotationX": 0.0,
+	"itemScaleZ": 1.0,
+	"blockingRotationZ": 0.0,
+	"itemScaleX": 1.0,
+	"disableItemPickupAnimation": false,
+	"blockingRotationY": 0.0,
+	"blockingScale": 0.0,
+	"thinFishingRodLineThickness": false,
+	"disableAdventureSwing": false,
+	"useEquipAnimation": {
+		"class": "org.polyfrost.overflowanimations.util.enums.UseEquipAnimationSetting",
+		"value": "V1_8"
+	},
+	"miningFatigueSwingSpeed": 0.0,
+	"itemDrops2DColors": false,
+	"capeSneakPosition": false,
+	"lunarItemPositions": false,
+	"damageTintHeldItems": {
+		"class": "org.polyfrost.overflowanimations.util.enums.DamageTintHeldItemsSetting",
+		"value": "OFF"
+	},
+	"xpOrbPosition": false,
+	"maxGlintProperties": false,
+	"projectileRotationX": 0.0,
+	"projectileRotationY": 0.0,
+	"projectileRotationZ": 0.0,
+	"dinnerboneMode": false,
+	"configVersion": 0,
+	"punchingDuringUsageParticles": {
+		"class": "org.polyfrost.overflowanimations.util.enums.BlockHittingParticlesSetting",
+		"value": "SHOWN"
+	},
+	"itemDropsFaceCameraRotationFix": false,
+	"glintAffectsArmorTint": false,
+	"alwaysUsageSwing": false,
+	"disableDropSwingInContainers": false,
+	"itemFramed2D": false,
+	"strictItemPositionsInThirdPerson": true,
+	"scaleConsumeWithItem": false,
+	"consumeRotationZ": 0.0,
+	"scaleHandWithItem": false,
+	"disableSwingTranslate": false,
+	"usingTextureInGUI": {
+		"class": "org.polyfrost.overflowanimations.util.enums.UsingTextureInGUISetting",
+		"value": "V1_9"
+	},
+	"fireballPositionX": 0.0,
+	"fireballPositionY": 0.0,
+	"fixItemUsageVisualInGUI": true,
+	"fireballRotationY": 0.0,
+	"fireballRotationZ": 0.0,
+	"fireballPositionZ": 0.0,
+	"fireballRotationX": 0.0,
+	"wavyArms": false,
+	"scaleAnimationsWithItem": true,
+	"debugHudTextShadow": false,
+	"thirdPersonBlockAnimation": {
+		"class": "org.polyfrost.overflowanimations.util.enums.ThirdPersonBlockAnimationSetting",
+		"value": "V1_7"
+	},
+	"hitColorArmor": {
+		"class": "org.polyfrost.overflowanimations.util.enums.HitColorArmorSetting",
+		"value": "RED"
+	},
+	"disconnectServerToTitleScreen": false,
+	"armorGlint": {
+		"class": "org.polyfrost.overflowanimations.util.enums.ArmorGlintSetting",
+		"value": "V1_8"
+	},
+	"thirdPersonCrosshair": {
+		"class": "org.polyfrost.overflowanimations.util.enums.ThirdPersonCrosshairSetting",
+		"value": "V1_9"
+	},
+	"ignoreHasteSpeed": false,
+	"backwardsWalking": {
+		"class": "org.polyfrost.overflowanimations.util.enums.BackwardsWalkingSetting",
+		"value": "VANILLA"
+	},
+	"damageTintCape": false,
+	"offsetHurtTiltTime": true,
+	"thinBlockPositions": false,
+	"eggSnowballParticles": true,
+	"dinnerboneModeEntities": false,
+	"itemSwingSpeed": 0.0,
+	"viewBobbingTilt": {
+		"class": "org.polyfrost.overflowanimations.util.enums.ViewBobbingTiltSetting",
+		"value": "V1_14"
+	},
+	"droppedPositionX": 0.0,
+	"coloredPotionBottles": false,
+	"itemOffsetX": 0.0,
+	"itemRotationX": 0.0,
+	"droppedRotationY": 0.0,
+	"itemOffsetY": 0.0,
+	"droppedRotationX": 0.0,
+	"droppedPositionY": 0.0,
+	"droppedPositionZ": 0.0,
+	"itemOffsetZ": 0.0,
+	"droppedRotationZ": 0.0,
+	"punchingDuringUsage": {
+		"class": "org.polyfrost.overflowanimations.util.enums.BlockHittingSetting",
+		"value": "V1_7"
+	},
+	"itemRotationZ": 0.0,
+	"itemRotationY": 0.0,
+	"blockingPositionZ": 0.0,
+	"blockingPositionY": 0.0,
+	"fireballScale": 0.0,
+	"blockingPositionX": 0.0,
+	"tabListStyle": {
+		"class": "org.polyfrost.overflowanimations.util.enums.TabListSetting",
+		"value": "V1_8"
+	},
+	"damageTintStyle": {
+		"class": "org.polyfrost.overflowanimations.util.enums.DamageTintSetting",
+		"value": "VANILLA"
+	},
+	"capeMovement": {
+		"class": "org.polyfrost.overflowanimations.util.enums.CapeMovementSetting",
+		"value": "V1_12"
+	},
+	"disableSwingPivot": false,
+	"potionColors": {
+		"class": "org.polyfrost.overflowanimations.util.enums.PotionColorsSetting",
+		"value": "VANILLA"
+	},
+	"equipAnimationVersion": {
+		"class": "org.polyfrost.overflowanimations.util.enums.EquipAnimationVersionSetting",
+		"value": "V1_7"
+	},
+	"customRodLine": false,
+	"disableDebugHudBackground": false,
+	"consumeSpeed": 0.0,
+	"planarSkyFog": false,
+	"swingPositionY": 0.0,
+	"swingPositionZ": 0.0,
+	"swingPositionX": 0.0,
+	"itemGlint": {
+		"class": "org.polyfrost.overflowanimations.util.enums.ItemGlintSetting",
+		"value": "V1_15"
+	},
+	"consumeScale": 0.0,
+	"disableHurtCamera": false,
+	"inventoryEffects": {
+		"class": "org.polyfrost.overflowanimations.util.enums.InventoryEffectsSetting",
+		"value": "V1_8"
+	},
+	"projectilePositionY": 0.0,
+	"longerUnsneak": {
+		"class": "org.polyfrost.overflowanimations.util.enums.UnsneakSetting",
+		"value": "LONG"
+	},
+	"projectilePositionX": 0.0,
+	"fishingRodVersion": {
+		"class": "org.polyfrost.overflowanimations.util.enums.FishingRodVersionSetting",
+		"value": "V1_7"
+	},
+	"thirdPersonItemPositions": {
+		"class": "org.polyfrost.overflowanimations.util.enums.ThirdPersonItemPositionsSetting",
+		"value": "AUTO"
+	},
+	"fakeMissPenaltyParticles": false,
+	"resetMiningOnUse": false,
+	"droppedScale": 0.0,
+	"fastGrass": false,
+	"disableAdventureUsageParticles": false,
+	"sneakAnimation": {
+		"class": "org.polyfrost.overflowanimations.util.enums.SneakAnimationSetting",
+		"value": "V1_7"
+	},
+	"reequipSpeed": 0.4,
+	"disableConsumeCentering": false,
+	"sneakBobbing": {
+		"class": "org.polyfrost.overflowanimations.util.enums.SneakBobbingSetting",
+		"value": "V1_21_2"
+	},
+	"projectilePositionZ": 0.0,
+	"droppedItems2D": {
+		"class": "org.polyfrost.overflowanimations.util.enums.DroppedItemsSetting",
+		"value": "MODEL"
+	},
+	"fireballModel": false,
+	"fakeMissPenaltySwing": true,
+	"customSwingSpeed": false,
+	"itemPickupPosition": true,
+	"fishingRodLineFov": true,
+	"glintOnItemFramed2D": false,
+	"sneakEyeHeight": {
+		"class": "org.polyfrost.overflowanimations.util.enums.SneakEyeHeightSetting",
+		"value": "VANILLA"
+	},
+	"legacyProjectiles": false,
+	"projectileScale": 0.0,
+	"cameraVersion": {
+		"class": "org.polyfrost.overflowanimations.util.enums.CameraVersionSetting",
+		"value": "V1_8"
+	},
+	"persistentBlockOutline": false,
+	"consumePositionX": 0.0,
+	"smartSwingScaling": false,
+	"consumePositionZ": 0.0,
+	"consumePositionY": 0.0,
+	"consumeRotationY": 0.0,
+	"blockHitWhileMining": true,
+	"consumeRotationX": 0.0,
+	"centerScrollableListWidgets": false,
+	"ignoreMiningFatigueSpeed": false,
+	"disableAdventureUsageSwinging": false,
+	"rodLinePositionZ": 0.0,
+	"rodLinePositionX": 0.0,
+	"headRotationInterpolation": {
+		"class": "org.polyfrost.overflowanimations.util.enums.HeadRotationInterpolationSetting",
+		"value": "V1_13"
+	},
+	"rodLinePositionY": 0.0,
+	"fishingRodLineThickness": 0.0,
+	"disableRandomBlockRotations": false,
+	"glintOnItemDrops2D": false,
+	"consumeIntensity": 0.0,
+	"healthBarFlashing": {
+		"class": "org.polyfrost.overflowanimations.util.enums.HeartFlashingSetting",
+		"value": "V1_7"
+	},
+	"lunarBlockHitPosition": false,
+	"hasteSwingSpeed": 0.0,
+	"itemDropsFaceCamera": false,
+	"blockMiningProgress": {
+		"class": "org.polyfrost.overflowanimations.util.enums.BlockMiningProgressSetting",
+		"value": "V1_20"
+	},
+	"potionGlint": {
+		"class": "org.polyfrost.overflowanimations.util.enums.PotionGlintSetting",
+		"value": "V1_7"
+	},
+	"slimArmPosition": {
+		"class": "org.polyfrost.overflowanimations.util.enums.SlimArmPositionSetting",
+		"value": "V1_15"
+	},
+	"modEnabled": true,
+	"dropSwing": {
+		"class": "org.polyfrost.overflowanimations.util.enums.DropSwingSetting",
+		"value": "V1_15"
+	},
+	"applyCustomizationToBlockItems": true,
+	"voidFog": {
+		"class": "org.polyfrost.overflowanimations.util.enums.VoidFogSetting",
+		"value": "PARTICLES"
+	},
+	"entityItemPositions": true,
+	"firstPersonItemPositions": {
+		"class": "org.polyfrost.overflowanimations.util.enums.FirstPersonItemPositionsSetting",
+		"value": "AUTO"
+	},
+	"damageTilt": {
+		"class": "org.polyfrost.overflowanimations.util.enums.DamageTiltSetting",
+		"value": "V1_8"
+	},
+	"debugCrosshairStyle": {
+		"class": "org.polyfrost.overflowanimations.util.enums.DebugCrosshairSetting",
+		"value": "VANILLA"
+	},
+	"disableHandSway": false,
+	"flameOffset": true,
+	"legacyDebugScreen": false,
+	"itemPickupOffset": 0.0
+}

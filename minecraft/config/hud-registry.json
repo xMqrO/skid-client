@@ -1,0 +1,21 @@
+{
+	"knownHuds": [
+		"org.polyfrost.chatting.hud.ChatWindowHud", 
+		"org.polyfrost.vanillahud.hud.TabListHud", 
+		"org.polyfrost.vanillahud.hud.ActionBarHud", 
+		"org.polyfrost.vanillahud.hud.BossBarHud", 
+		"org.polyfrost.vanillahud.hud.HotbarHud", 
+		"org.polyfrost.evergreenhud.client.hud.media.MediaHud", 
+		"org.polyfrost.vanillahud.hud.ScoreboardHud", 
+		"org.polyfrost.vanillahud.hud.TitleHud", 
+		"org.polyfrost.vanillahud.hud.HeldItemTooltipHud", 
+		"org.polyfrost.evergreenhud.client.hud.FpsHud", 
+		"org.polyfrost.evergreenhud.client.hud.CpsHud", 
+		"org.polyfrost.evergreenhud.client.hud.keystrokes.KeystrokesHud", 
+		"org.polyfrost.evergreenhud.client.hud.PingHud", 
+		"org.polyfrost.evergreenhud.client.hud.potion.PotionEffectsHud", 
+		"dev.deftu.screencapper.gui.ScreenshotPreviewHud", 
+		"org.polyfrost.polyplus.client.party.PartyVoiceHud", 
+		"org.polyfrost.evergreenhud.client.hud.mouse.MouseStrokesHud"
+	]
+}

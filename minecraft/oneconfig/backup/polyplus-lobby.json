@@ -1,0 +1,21 @@
+{
+	"lobbyMusicVolumeInherited": false,
+	"tourSeen": false,
+	"lobbyMusic": {
+		"class": "org.polyfrost.polyplus.client.lobby.LobbyMusic",
+		"value": "MATCH_SCENE"
+	},
+	"migratedFromSplitConfigs": false,
+	"lobbyMusicVolume": 100.0,
+	"muteLobbyMusicUnfocused": false,
+	"serverListView": false,
+	"quitWithoutConfirmation": false,
+	"lobbyTime": {
+		"class": "org.polyfrost.polyplus.client.lobby.LobbyTime",
+		"value": "CAPTURED"
+	},
+	"lobbyReveal": {
+		"class": "org.polyfrost.polyplus.client.lobby.LobbyReveal",
+		"value": "RANDOM"
+	}
+}

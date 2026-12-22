@@ -1,0 +1,20 @@
+{
+	"flyBoostAmount": 4.0,
+	"keybindToggleSprintKey": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.BindNotInScreen"
+	},
+	"toggleFlyBoost": false,
+	"keybindToggleSneakKey": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.BindNotInScreen"
+	},
+	"showSprintTextWhileFlying": true,
+	"unsneakOnFlightStart": true,
+	"keybindToggleSprint": false,
+	"toggleSneakState": false,
+	"isEnabled": true,
+	"toggleSneak": false,
+	"disableWTapSprint": false,
+	"toggleSprint": true,
+	"toggleSprintState": true,
+	"keybindToggleSneak": false
+}

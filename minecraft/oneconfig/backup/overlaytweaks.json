@@ -1,0 +1,13 @@
+{
+	"customFireOverlayOpacity": 100.0,
+	"equipableOpacity": 100.0,
+	"handInvisibilityOpacity": 0.0,
+	"fireOverlayHeight": 0.0,
+	"removeWaterOverlay": false,
+	"elderGuardianScale": 1.0,
+	"suffocationOverlayBrightness": 10.0,
+	"keepHand": false,
+	"elderGuardianOpacity": 100.0,
+	"removeFireOverlay": false,
+	"netherPortalOpacity": 100.0
+}

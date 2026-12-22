@@ -1,0 +1,110 @@
+{
+	"emoteWheelKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind"
+	},
+	"jvmAdviceShownAt": 0,
+	"voiceInputMode": {
+		"class": "org.polyfrost.polyplus.client.party.VoiceInputMode",
+		"value": "VOICE_ACTIVITY"
+	},
+	"vanillaOfferDismissed": false,
+	"voiceOutputVolume": 100.0,
+	"onboardingSkinLayers": false,
+	"onboardingWaveyCapesSettled": false,
+	"onboardingGamma": 100.0,
+	"apiUrl": {
+		"class": "org.polyfrost.polyplus.BackendUrl",
+		"value": "PRODUCTION"
+	},
+	"voiceOutputDevice": "",
+	"onboardingLightTheme": false,
+	"onboardingSkinLayersSettled": false,
+	"pingKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind",
+		"mouseBtns": [
+			"key.mouse.middle"
+		]
+	},
+	"onboardingPolyBlurApplied": false,
+	"onboardingToggleSprint": true,
+	"onboardingCompleted": false,
+	"voiceNoticeAccepted": false,
+	"onboardingShieldHeightSettled": false,
+	"onboardingDynamicLightsSettled": false,
+	"onboardingHorseOpacity": 100.0,
+	"alphabeticalModOrder": false,
+	"brandedStartup": true,
+	"onboardingBetterGrassSettled": false,
+	"voiceJavaSound": false,
+	"voiceActivityThreshold": 50.0,
+	"showChatEmoji": true,
+	"onboardingShieldHeight": 0.0,
+	"onboardingGammaSettled": false,
+	"voiceProximityRange": 48.0,
+	"animatiumItemPositionReset": false,
+	"toggleMuteKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind"
+	},
+	"onboardingFeaturesApplied": false,
+	"adaptiveBlurApplied": false,
+	"ramAdviceNotifications": true,
+	"onboardingGuidesShown": 0,
+	"onboardingWaveyCapes": false,
+	"voiceHideIp": true,
+	"voiceMemberVolumes": "",
+	"onboardingGammaToggled": 1500.0,
+	"onboardingBlockHighlightConfig": "",
+	"joinLeaveVoiceKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind"
+	},
+	"defaultSettingsApplied": false,
+	"itemPhysicDefaultApplied": false,
+	"onboardingFireOverlayHeight": 0.0,
+	"onboardingFireOverlayOpacity": 90.0,
+	"acceptedLegalTerms": true,
+	"onboardingModSettingsVersion": 0,
+	"onboardingMotionBlurMode": -1,
+	"socialsMenuKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind",
+		"keyCodes": [
+			"key.keyboard.tab"
+		],
+		"mods": 1
+	},
+	"toggleDeafenKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind"
+	},
+	"voiceLinuxRtc": false,
+	"appliedDefaults": "",
+	"onboardingDynamicLightsMode": 0,
+	"onboardingBlockHighlightSettled": false,
+	"onboardingSprintApplied": false,
+	"onboardingMotionBlur": 3,
+	"wardrobeKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind"
+	},
+	"showPolyPlusIndicator": true,
+	"disableNarratorWhileMuted": true,
+	"voiceInputVolume": 100.0,
+	"modOrderSeed": "",
+	"voiceMemberMutes": "",
+	"badModWarnings": true,
+	"onboardingGammaSmooth": false,
+	"voiceEnabled": true,
+	"onboardingBetterGrassMode": 0,
+	"autoRefreshSession": true,
+	"dynamicFov": true,
+	"voiceInputDevice": "",
+	"onboardingGuiScale": 0,
+	"onboardingFireOverlaySettled": false,
+	"onboardingUiStyle": 0,
+	"ignoredBadMods": "",
+	"onboardingMountOpacitySettled": false,
+	"voiceAutoJoin": false,
+	"voicePushToTalkKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind",
+		"keyCodes": [
+			"key.keyboard.v"
+		]
+	}
+}

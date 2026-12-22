@@ -1,0 +1,10 @@
+{
+	"config": "ItemPhysicLite",
+	"version": 0,
+	"options": {
+		"ItemPhysicConfig": {
+			"Toggle mod": true,
+			"Falling rotation speed": 1.0
+		}
+	}
+}

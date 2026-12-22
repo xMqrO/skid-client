@@ -1,0 +1,34 @@
+{
+	"mainMenuFpsLimit": 260,
+	"lastSeenNewsMillis": 0,
+	"hideMainMenuQuickplay": false,
+	"mainMenu": {
+		"class": "org.polyfrost.polyplus.client.MainMenuChoice",
+		"value": "LOBBY"
+	},
+	"mainMenuBackground": {
+		"class": "org.polyfrost.polyplus.client.gui.MainMenuBackground",
+		"value": "PANORAMA"
+	},
+	"swapMainMenuSideColumns": false,
+	"useVanillaMainMenu": false,
+	"usePolyPlusPauseMenu": false,
+	"modernInGameMenus": true,
+	"hideMainMenuModButtons": false,
+	"hidePanoramaOverlay": false,
+	"pauseMenuPlayerPanel": true,
+	"migratedFromLegacyConfig": true,
+	"hideMainMenuHostWorld": false,
+	"hideMainMenuRealms": false,
+	"hideMainMenuPlayerPreview": false,
+	"hideMainMenuSocial": false,
+	"hideMainMenuCosmetics": false,
+	"hideMainMenuAltManager": false,
+	"customPanorama": true,
+	"hideMainMenuFooter": false,
+	"mainMenuFpsLimitMode": {
+		"class": "org.polyfrost.polyplus.client.MainMenuFpsLimitMode",
+		"value": "SMART"
+	},
+	"panoramaInAllMenus": true
+}

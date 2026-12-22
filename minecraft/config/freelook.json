@@ -1,0 +1,27 @@
+{
+	"pressMode": 0,
+	"onCycleChange": 1,
+	"activationKey": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.BindNotInScreen",
+		"keyCodes": [
+			"key.keyboard.left.alt"
+		]
+	},
+	"holdThreshold": 300.0,
+	"cinematicCamera": 0.0,
+	"enabled": false,
+	"Yaw": {
+		"enabled": true,
+		"invert": true
+	},
+	"smoothCamera": true,
+	"Pitch": {
+		"invert": true,
+		"lock": true,
+		"enabled": true
+	},
+	"perspectiveType": 1,
+	"sensitivity": 100.0,
+	"migratedDefaults": true,
+	"migratedVanillaKeybind": true
+}

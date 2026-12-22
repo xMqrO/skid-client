@@ -1,0 +1,6 @@
+{
+	"lowerSkyVoidDarkness": true,
+	"removeVoidBox": true,
+	"removeSkyInVoid": false,
+	"removeSunriseAndSunsetColoring": false
+}

@@ -1,0 +1,3 @@
+default-profile: closet hypixel
+enable-http-requests: true
+enable-websockets: true

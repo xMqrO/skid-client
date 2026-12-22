@@ -1,0 +1,20 @@
+{
+	"enableHat": false,
+	"enableJacket": false,
+	"enableLeftSleeve": false,
+	"enableRightSleeve": true,
+	"enableLeftPants": false,
+	"enableRightPants": false,
+	"baseVoxelSize": 0.54999983,
+	"bodyVoxelWidthSize": 1.8500001,
+	"headVoxelSize": 0.98000014,
+	"renderDistanceLOD": 14,
+	"enableSkulls": true,
+	"enableSkullsItems": true,
+	"skullVoxelSize": 1.1,
+	"fastRender": true,
+	"compatibilityMode": true,
+	"irisCompatibilityMode": false,
+	"applySodiumWorkaround": false,
+	"firstPersonPixelScaling": 1.1
+}

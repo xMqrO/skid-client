@@ -1,0 +1,217 @@
+{
+	"fillScalingGroup": {
+		"fillExpandBlocks": 0.0,
+		"fillExpandPercent": 1.0
+	},
+	"lineThicknessGroup": {
+		"lineThicknessSpeed": 15.0,
+		"animateLineThickness": false
+	},
+	"fillMiscGroup": {
+		"fillType": {
+			"class": "tektonikal.customblockhighlight.util.FaceMode",
+			"value": "ALL"
+		},
+		"fillDepthTest": {
+			"class": "tektonikal.customblockhighlight.util.DepthTestMode",
+			"value": "NORMAL"
+		}
+	},
+	"slineScalingGroup": {
+		"slineExpandPercent": 1.0,
+		"slineExpand": 0.0
+	},
+	"scaleGroup": {
+		"scaleSpeed": 15.0,
+		"scale": false
+	},
+	"miscGroup": {
+		"updateWhenUnfocused": false,
+		"rotations": false,
+		"rotationSpeed": 20.0,
+		"connectedBlocks": true
+	},
+	"globalModToggle": true,
+	"toutlineEnabled": false,
+	"lineColorGroup": {
+		"lineRainbowDelay": 250,
+		"lineSaturation": 1.0,
+		"lineCol": {
+			"value": [
+				0, 
+				0, 
+				0, 
+				103
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"lineCol2": {
+			"value": [
+				0, 
+				0, 
+				0, 
+				103
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"lineBrightness": 1.0
+	},
+	"lineShapeGroup": {
+		"shapeStyle": {
+			"class": "tektonikal.customblockhighlight.util.ShapeStyle",
+			"value": "COLLISION_SHAPE"
+		},
+		"outlineType": {
+			"class": "tektonikal.customblockhighlight.util.FaceMode",
+			"value": "AIR_EXPOSED"
+		},
+		"lineDepthTest": {
+			"class": "tektonikal.customblockhighlight.util.DepthTestMode",
+			"value": "NORMAL"
+		},
+		"lineWidth": 2.5
+	},
+	"tlineColorGroup": {
+		"tlineCol": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"tlineSaturation": 1.0,
+		"tlineCol2": {
+			"value": [
+				0, 
+				0, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"tlineRainbowDelay": 250,
+		"tlineBrightness": 1.0
+	},
+	"tlineShapeGroup": {
+		"tshapeStyle": {
+			"class": "tektonikal.customblockhighlight.util.ShapeStyle",
+			"value": "CLASSIC_BOX"
+		},
+		"toutlineType": {
+			"class": "tektonikal.customblockhighlight.util.FaceMode",
+			"value": "AIR_EXPOSED"
+		},
+		"tlineWidth": 5.0,
+		"tlineDepthTest": {
+			"class": "tektonikal.customblockhighlight.util.DepthTestMode",
+			"value": "ALWAYS_PASS"
+		}
+	},
+	"lineSubdivisionGroup": {
+		"cutFromCorner": 0.0,
+		"cutFromCenter": 0.0
+	},
+	"renderConditionsGroup": {
+		"allowEntities": false,
+		"allowLiquids": false,
+		"onlySourceBlocks": false,
+		"whenHoldingAppropriate": false,
+		"showWhenNoInteraction": false,
+		"showWhenNoHud": false
+	},
+	"fillColorGroup": {
+		"fillCol": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				128
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"fillBrightness": 1.0,
+		"fillSaturation": 1.0,
+		"fillCol2": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				128
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"fillRainbowDelay": 250
+	},
+	"fillEnabled": true,
+	"fadeGroup": {
+		"fadeOutSpeed": 15.0,
+		"fadeIn": false,
+		"fadeInSpeed": 15.0,
+		"fadeOut": false
+	},
+	"lineScalingGroup": {
+		"lineExpand": 0.0,
+		"lineExpandPercent": 1.0
+	},
+	"tlineSubdivisionGroup": {
+		"tcutFromCorner": 0.0,
+		"tcutFromCenter": 0.0
+	},
+	"easingGroup": {
+		"easeSpeed": 20.0,
+		"doEasing": false,
+		"improvedEasing": false
+	},
+	"tlineScalingGroup": {
+		"tlineExpand": 0.0,
+		"tlineExpandPercent": 1.0
+	},
+	"configGroup": {},
+	"slineShapeGroup": {
+		"slineWidth": 5.0,
+		"soutlineType": {
+			"class": "tektonikal.customblockhighlight.util.FaceMode",
+			"value": "AIR_EXPOSED"
+		},
+		"sshapeStyle": {
+			"class": "tektonikal.customblockhighlight.util.ShapeStyle",
+			"value": "CLASSIC_BOX"
+		},
+		"slineDepthTest": {
+			"class": "tektonikal.customblockhighlight.util.DepthTestMode",
+			"value": "ALWAYS_PASS"
+		}
+	},
+	"soutlineEnabled": false,
+	"slineColorGroup": {
+		"slineSaturation": 1.0,
+		"slineCol": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"slineBrightness": 1.0,
+		"slineRainbowDelay": 250,
+		"slineCol2": {
+			"value": [
+				0, 
+				0, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		}
+	},
+	"vanillaOutline": false,
+	"outlineEnabled": false,
+	"slineSubdivisionGroup": {
+		"scutFromCenter": 0.0,
+		"scutFromCorner": 0.0
+	}
+}

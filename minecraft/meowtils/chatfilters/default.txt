@@ -1,0 +1,36 @@
+# Visit docs.meowtils.dev/modules/utility/chatfilter for full documentation.
+# # - comment, will ignore any text after this
+# ?meow - contains meow
+# =meow - equals meow
+# <meow - starts with meow
+# >meow - ends with meow
+# !<any operator> - reversed condition
+# ? - combines conditions
+# -server - server/game name in scoreboard, limits filter to this only
+-hypixel
+?You are still radiating with Generosity!
+?Your game was boosted by
+<You tipped
+>'s Network Booster)
+=You are AFK. Move around to return from AFK.
+?joined the lobby!
+=If you get disconnected use /rejoin to join back in the game.
+?Click here to watch the Replay!
+<Teaming is not allowed
+=[WATCHDOG ANNOUNCEMENT]
+?Watchdog has banned
+=Blacklisted modifications are a bannable offense!
+=Rate this map by clicking: [5] [4] [3] [2] [1]
+=Prepare your defenses!
+=Click with any sword or bow to activate your skill!
+=Resource pack not working? Type /resource to fix it!
+=All games in this lobby are currently in development.
+<Click here to leave feedback!
+<PIT! Latest update:
+<>>> [MVP++] & ?joined the lobby!
+<Staff have banned an additional & >in the last 7 days.
+=Cross-teaming is not allowed! Report cross-teamers using /report.
+=Teaming with the Murderer is not allowed!
+?Gain XP and coins by » CLICKING HERE! «
+=Command Failed: This command is on cooldown! Try again in about a second!
+=Buy Network Boosters at https://store.hypixel.net

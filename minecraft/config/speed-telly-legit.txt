@@ -1,0 +1,3 @@
+rotations=off
+clicks=fast
+jumps=auto

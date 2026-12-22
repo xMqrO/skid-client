@@ -1,0 +1,1627 @@
+{
+	"retainToggle": true,
+	"MOB": {
+		"MOB_sideIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"MOB_outlineThickness": 1.0,
+		"MOB_eyeHeightIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"MOB_viewRayHoverColor": {
+			"value": [
+				0, 
+				0, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"MOB_iframeColor": false,
+		"MOB_override": false,
+		"MOB_eyeHeightColor": {
+			"value": [
+				255, 
+				0, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"MOB_viewRayColor": {
+			"value": [
+				0, 
+				0, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"MOB_outlineIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"MOB_sideHoverColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"MOB_showViewRay": true,
+		"MOB_showSide": false,
+		"MOB_showOutline": true,
+		"MOB_eyeHeightHoverColor": {
+			"value": [
+				255, 
+				0, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"MOB_showCondition": 0,
+		"MOB_dashFactor": 10,
+		"MOB_outlineHoverColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"MOB_sideColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"MOB_hoverColor": false,
+		"MOB_drawOverEntity": false,
+		"MOB_lineMode": 0,
+		"MOB_viewRayThickness": 1.0,
+		"MOB_outlineColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"MOB_showEyeHeight": true,
+		"MOB_eyeHeightThickness": 1.0,
+		"MOB_viewRayIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		}
+	},
+	"accurateHitboxes": true,
+	"FIREBALL": {
+		"FIREBALL_iframeColor": false,
+		"FIREBALL_eyeHeightHoverColor": {
+			"value": [
+				255, 
+				0, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"FIREBALL_outlineIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"FIREBALL_sideHoverColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"FIREBALL_showEyeHeight": true,
+		"FIREBALL_outlineThickness": 1.0,
+		"FIREBALL_showCondition": 0,
+		"FIREBALL_lineMode": 0,
+		"FIREBALL_hoverColor": false,
+		"FIREBALL_viewRayColor": {
+			"value": [
+				0, 
+				0, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"FIREBALL_outlineColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"FIREBALL_viewRayHoverColor": {
+			"value": [
+				0, 
+				0, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"FIREBALL_sideIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"FIREBALL_sideColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"FIREBALL_viewRayThickness": 1.0,
+		"FIREBALL_showViewRay": true,
+		"FIREBALL_dashFactor": 10,
+		"FIREBALL_eyeHeightIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"FIREBALL_drawOverEntity": false,
+		"FIREBALL_showOutline": true,
+		"FIREBALL_showSide": false,
+		"FIREBALL_eyeHeightColor": {
+			"value": [
+				255, 
+				0, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"FIREBALL_eyeHeightThickness": 1.0,
+		"FIREBALL_override": false,
+		"FIREBALL_outlineHoverColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"FIREBALL_viewRayIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		}
+	},
+	"toggleKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.BindNotInScreen",
+		"keyCodes": [
+			"key.keyboard.f3", 
+			"key.keyboard.b"
+		]
+	},
+	"toggled": false,
+	"ARMOR_STAND": {
+		"ARMOR_STAND_showViewRay": true,
+		"ARMOR_STAND_showCondition": 0,
+		"ARMOR_STAND_showOutline": true,
+		"ARMOR_STAND_outlineThickness": 1.0,
+		"ARMOR_STAND_eyeHeightColor": {
+			"value": [
+				255, 
+				0, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ARMOR_STAND_viewRayThickness": 1.0,
+		"ARMOR_STAND_sideIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ARMOR_STAND_drawOverEntity": false,
+		"ARMOR_STAND_lineMode": 0,
+		"ARMOR_STAND_eyeHeightThickness": 1.0,
+		"ARMOR_STAND_hoverColor": false,
+		"ARMOR_STAND_viewRayHoverColor": {
+			"value": [
+				0, 
+				0, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ARMOR_STAND_eyeHeightHoverColor": {
+			"value": [
+				255, 
+				0, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ARMOR_STAND_viewRayIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ARMOR_STAND_sideColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ARMOR_STAND_viewRayColor": {
+			"value": [
+				0, 
+				0, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ARMOR_STAND_dashFactor": 10,
+		"ARMOR_STAND_outlineHoverColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ARMOR_STAND_sideHoverColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ARMOR_STAND_iframeColor": false,
+		"ARMOR_STAND_showSide": false,
+		"ARMOR_STAND_eyeHeightIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ARMOR_STAND_outlineIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ARMOR_STAND_override": false,
+		"ARMOR_STAND_showEyeHeight": true,
+		"ARMOR_STAND_outlineColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		}
+	},
+	"SELF": {
+		"SELF_outlineHoverColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"SELF_outlineThickness": 1.0,
+		"SELF_outlineIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"SELF_eyeHeightThickness": 1.0,
+		"SELF_viewRayIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"SELF_viewRayThickness": 1.0,
+		"SELF_showViewRay": true,
+		"SELF_sideIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"SELF_hoverColor": false,
+		"SELF_iframeColor": false,
+		"SELF_showOutline": true,
+		"SELF_override": false,
+		"SELF_showSide": false,
+		"SELF_outlineColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"SELF_viewRayColor": {
+			"value": [
+				0, 
+				0, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"SELF_drawOverEntity": false,
+		"SELF_showCondition": 0,
+		"SELF_eyeHeightHoverColor": {
+			"value": [
+				255, 
+				0, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"SELF_lineMode": 0,
+		"SELF_eyeHeightColor": {
+			"value": [
+				255, 
+				0, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"SELF_eyeHeightIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"SELF_sideHoverColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"SELF_dashFactor": 10,
+		"SELF_viewRayHoverColor": {
+			"value": [
+				0, 
+				0, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"SELF_showEyeHeight": true,
+		"SELF_sideColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		}
+	},
+	"hideInF1": true,
+	"enabled": false,
+	"PLAYER": {
+		"PLAYER_eyeHeightHoverColor": {
+			"value": [
+				255, 
+				0, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"PLAYER_outlineHoverColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"PLAYER_lineMode": 0,
+		"PLAYER_iframeColor": false,
+		"PLAYER_viewRayThickness": 1.0,
+		"PLAYER_eyeHeightIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"PLAYER_drawOverEntity": false,
+		"PLAYER_viewRayIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"PLAYER_sideColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"PLAYER_dashFactor": 10,
+		"PLAYER_eyeHeightThickness": 1.0,
+		"PLAYER_sideIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"PLAYER_showOutline": true,
+		"PLAYER_showEyeHeight": true,
+		"PLAYER_eyeHeightColor": {
+			"value": [
+				255, 
+				0, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"PLAYER_outlineColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"PLAYER_showCondition": 0,
+		"PLAYER_outlineThickness": 1.0,
+		"PLAYER_viewRayHoverColor": {
+			"value": [
+				0, 
+				0, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"PLAYER_outlineIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"PLAYER_viewRayColor": {
+			"value": [
+				0, 
+				0, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"PLAYER_override": false,
+		"PLAYER_hoverColor": false,
+		"PLAYER_sideHoverColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"PLAYER_showViewRay": true,
+		"PLAYER_showSide": false
+	},
+	"ITEM": {
+		"ITEM_viewRayThickness": 1.0,
+		"ITEM_sideHoverColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ITEM_outlineThickness": 1.0,
+		"ITEM_override": false,
+		"ITEM_eyeHeightThickness": 1.0,
+		"ITEM_iframeColor": false,
+		"ITEM_viewRayIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ITEM_eyeHeightHoverColor": {
+			"value": [
+				255, 
+				0, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ITEM_sideIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ITEM_outlineHoverColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ITEM_sideColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ITEM_outlineIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ITEM_viewRayColor": {
+			"value": [
+				0, 
+				0, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ITEM_showCondition": 0,
+		"ITEM_outlineColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ITEM_showEyeHeight": true,
+		"ITEM_showSide": false,
+		"ITEM_showViewRay": true,
+		"ITEM_eyeHeightColor": {
+			"value": [
+				255, 
+				0, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ITEM_dashFactor": 10,
+		"ITEM_eyeHeightIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ITEM_hoverColor": false,
+		"ITEM_lineMode": 0,
+		"ITEM_viewRayHoverColor": {
+			"value": [
+				0, 
+				0, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ITEM_showOutline": true,
+		"ITEM_drawOverEntity": false
+	},
+	"ARROW": {
+		"ARROW_showSide": false,
+		"ARROW_eyeHeightThickness": 1.0,
+		"ARROW_iframeColor": false,
+		"ARROW_viewRayColor": {
+			"value": [
+				0, 
+				0, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ARROW_viewRayIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ARROW_viewRayThickness": 1.0,
+		"ARROW_viewRayHoverColor": {
+			"value": [
+				0, 
+				0, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ARROW_eyeHeightColor": {
+			"value": [
+				255, 
+				0, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ARROW_hoverColor": false,
+		"ARROW_showEyeHeight": true,
+		"ARROW_sideIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ARROW_outlineColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ARROW_outlineIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ARROW_showViewRay": true,
+		"ARROW_drawOverEntity": false,
+		"ARROW_outlineThickness": 1.0,
+		"ARROW_showCondition": 0,
+		"ARROW_eyeHeightHoverColor": {
+			"value": [
+				255, 
+				0, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ARROW_eyeHeightIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ARROW_showOutline": true,
+		"ARROW_override": false,
+		"ARROW_outlineHoverColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ARROW_dashFactor": 10,
+		"ARROW_sideHoverColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ARROW_sideColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"ARROW_lineMode": 0,
+		"ARROW_showGrounded": true
+	},
+	"FRAMES": {
+		"FRAMES_eyeHeightIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"FRAMES_sideColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"FRAMES_showCondition": 0,
+		"FRAMES_iframeColor": false,
+		"FRAMES_eyeHeightColor": {
+			"value": [
+				255, 
+				0, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"FRAMES_viewRayHoverColor": {
+			"value": [
+				0, 
+				0, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"FRAMES_viewRayColor": {
+			"value": [
+				0, 
+				0, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"FRAMES_override": false,
+		"FRAMES_drawOverEntity": false,
+		"FRAMES_viewRayIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"FRAMES_sideIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"FRAMES_outlineColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"FRAMES_eyeHeightThickness": 1.0,
+		"FRAMES_hoverColor": false,
+		"FRAMES_eyeHeightHoverColor": {
+			"value": [
+				255, 
+				0, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"FRAMES_showSide": false,
+		"FRAMES_viewRayThickness": 1.0,
+		"FRAMES_outlineHoverColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"FRAMES_outlineIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"FRAMES_showViewRay": true,
+		"FRAMES_showOutline": true,
+		"FRAMES_sideHoverColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"FRAMES_lineMode": 0,
+		"FRAMES_outlineThickness": 1.0,
+		"FRAMES_showEyeHeight": true,
+		"FRAMES_dashFactor": 10
+	},
+	"PROJECTILE": {
+		"PROJECTILE_showEyeHeight": true,
+		"PROJECTILE_showCondition": 0,
+		"PROJECTILE_showViewRay": true,
+		"PROJECTILE_eyeHeightColor": {
+			"value": [
+				255, 
+				0, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"PROJECTILE_viewRayHoverColor": {
+			"value": [
+				0, 
+				0, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"PROJECTILE_viewRayColor": {
+			"value": [
+				0, 
+				0, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"PROJECTILE_iframeColor": false,
+		"PROJECTILE_showSide": false,
+		"PROJECTILE_eyeHeightIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"PROJECTILE_eyeHeightThickness": 1.0,
+		"PROJECTILE_drawOverEntity": false,
+		"PROJECTILE_viewRayIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"PROJECTILE_override": false,
+		"PROJECTILE_outlineColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"PROJECTILE_dashFactor": 10,
+		"PROJECTILE_eyeHeightHoverColor": {
+			"value": [
+				255, 
+				0, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"PROJECTILE_outlineThickness": 1.0,
+		"PROJECTILE_hoverColor": false,
+		"PROJECTILE_showOutline": true,
+		"PROJECTILE_outlineIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"PROJECTILE_sideColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"PROJECTILE_sideIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"PROJECTILE_viewRayThickness": 1.0,
+		"PROJECTILE_sideHoverColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"PROJECTILE_lineMode": 0,
+		"PROJECTILE_outlineHoverColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		}
+	},
+	"XP": {
+		"XP_sideHoverColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"XP_showCondition": 0,
+		"XP_iframeColor": false,
+		"XP_outlineThickness": 1.0,
+		"XP_eyeHeightThickness": 1.0,
+		"XP_viewRayThickness": 1.0,
+		"XP_viewRayIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"XP_viewRayColor": {
+			"value": [
+				0, 
+				0, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"XP_sideColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"XP_viewRayHoverColor": {
+			"value": [
+				0, 
+				0, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"XP_eyeHeightColor": {
+			"value": [
+				255, 
+				0, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"XP_eyeHeightHoverColor": {
+			"value": [
+				255, 
+				0, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"XP_showOutline": true,
+		"XP_showViewRay": true,
+		"XP_lineMode": 0,
+		"XP_hoverColor": false,
+		"XP_eyeHeightIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"XP_sideIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"XP_drawOverEntity": false,
+		"XP_outlineIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"XP_showSide": false,
+		"XP_dashFactor": 10,
+		"XP_outlineColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"XP_outlineHoverColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"XP_override": false,
+		"XP_showEyeHeight": true
+	},
+	"thinWithDistance": true,
+	"MONSTER": {
+		"MONSTER_hoverColor": false,
+		"MONSTER_sideColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"MONSTER_dashFactor": 10,
+		"MONSTER_override": false,
+		"MONSTER_outlineThickness": 1.0,
+		"MONSTER_showCondition": 0,
+		"MONSTER_showEyeHeight": true,
+		"MONSTER_viewRayColor": {
+			"value": [
+				0, 
+				0, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"MONSTER_iframeColor": false,
+		"MONSTER_sideHoverColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"MONSTER_eyeHeightThickness": 1.0,
+		"MONSTER_viewRayThickness": 1.0,
+		"MONSTER_lineMode": 0,
+		"MONSTER_outlineColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"MONSTER_viewRayHoverColor": {
+			"value": [
+				0, 
+				0, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"MONSTER_showOutline": true,
+		"MONSTER_outlineIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"MONSTER_eyeHeightColor": {
+			"value": [
+				255, 
+				0, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"MONSTER_showViewRay": true,
+		"MONSTER_showSide": false,
+		"MONSTER_eyeHeightIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"MONSTER_eyeHeightHoverColor": {
+			"value": [
+				255, 
+				0, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"MONSTER_drawOverEntity": false,
+		"MONSTER_outlineHoverColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"MONSTER_viewRayIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"MONSTER_sideIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		}
+	},
+	"DEFAULT": {
+		"DEFAULT_drawOverEntity": false,
+		"DEFAULT_outlineColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"DEFAULT_outlineIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"DEFAULT_viewRayHoverColor": {
+			"value": [
+				0, 
+				0, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"DEFAULT_sideColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"DEFAULT_outlineThickness": 1.0,
+		"DEFAULT_eyeHeightHoverColor": {
+			"value": [
+				255, 
+				0, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"DEFAULT_dashFactor": 10,
+		"DEFAULT_viewRayColor": {
+			"value": [
+				0, 
+				0, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"DEFAULT_hoverColor": false,
+		"DEFAULT_showViewRay": true,
+		"DEFAULT_outlineHoverColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"DEFAULT_showSide": false,
+		"DEFAULT_iframeColor": false,
+		"DEFAULT_eyeHeightColor": {
+			"value": [
+				255, 
+				0, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"DEFAULT_showCondition": 0,
+		"DEFAULT_sideIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"DEFAULT_lineMode": 0,
+		"DEFAULT_showEyeHeight": true,
+		"DEFAULT_eyeHeightThickness": 1.0,
+		"DEFAULT_sideHoverColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"DEFAULT_eyeHeightIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"DEFAULT_viewRayIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"DEFAULT_showOutline": true,
+		"DEFAULT_viewRayThickness": 1.0
+	},
+	"WITHER_SKULL": {
+		"WITHER_SKULL_eyeHeightColor": {
+			"value": [
+				255, 
+				0, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"WITHER_SKULL_sideColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"WITHER_SKULL_outlineIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"WITHER_SKULL_outlineThickness": 1.0,
+		"WITHER_SKULL_eyeHeightThickness": 1.0,
+		"WITHER_SKULL_showSide": false,
+		"WITHER_SKULL_iframeColor": false,
+		"WITHER_SKULL_showViewRay": true,
+		"WITHER_SKULL_viewRayHoverColor": {
+			"value": [
+				0, 
+				0, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"WITHER_SKULL_viewRayIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"WITHER_SKULL_sideHoverColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"WITHER_SKULL_dashFactor": 10,
+		"WITHER_SKULL_override": false,
+		"WITHER_SKULL_showCondition": 0,
+		"WITHER_SKULL_lineMode": 0,
+		"WITHER_SKULL_eyeHeightHoverColor": {
+			"value": [
+				255, 
+				0, 
+				0, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"WITHER_SKULL_outlineColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"WITHER_SKULL_viewRayThickness": 1.0,
+		"WITHER_SKULL_drawOverEntity": false,
+		"WITHER_SKULL_showOutline": true,
+		"WITHER_SKULL_showEyeHeight": true,
+		"WITHER_SKULL_viewRayColor": {
+			"value": [
+				0, 
+				0, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"WITHER_SKULL_hoverColor": false,
+		"WITHER_SKULL_eyeHeightIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"WITHER_SKULL_outlineHoverColor": {
+			"value": [
+				255, 
+				255, 
+				255, 
+				255
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		},
+		"WITHER_SKULL_sideIframeColor": {
+			"value": [
+				255, 
+				85, 
+				85, 
+				63
+			],
+			"class": "org.polyfrost.compose.render.PolyColor"
+		}
+	}
+}

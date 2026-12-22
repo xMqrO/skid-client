@@ -1,0 +1,13 @@
+{
+    "formatVersion": 1,
+    "libraries": [
+        {
+            "name": "net.sf.jopt-simple:jopt-simple:5.0.4",
+            "url": "https://meta.polyfrost.org/maven/"
+        }
+    ],
+    "name": "jopt-simple",
+    "type": "release",
+    "uid": "net.sf.jopt-simple.jopt-simple",
+    "version": "5.0.4"
+}

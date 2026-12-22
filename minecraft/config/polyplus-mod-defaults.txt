@@ -1,0 +1,4 @@
+dynamic_fps.json states.unfocused.frame_rate_target = 10
+dynamic_fps.json states.unfocused.volume_multipliers.master = 1.0
+dynamic_fps.json states.invisible.run_garbage_collector = true
+dynamic_fps.json states.invisible.volume_multipliers.master = 1.0

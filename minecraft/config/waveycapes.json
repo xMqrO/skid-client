@@ -1,0 +1,9 @@
+{
+	"configVersion": 2,
+	"windMode": "NONE",
+	"capeStyle": "SMOOTH",
+	"capeMovement": "BASIC_SIMULATION_3D",
+	"gravity": 24,
+	"heightMultiplier": 9,
+	"straveMultiplier": 16
+}
