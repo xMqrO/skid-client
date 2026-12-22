@@ -18,9 +18,9 @@
 	"legacy_skin_layers": {
 		"path:layers/hat": false,
 		"path:rendering/fast_render": true,
-		"path:layers/jacket": false,
-		"path:scaling/body_voxel_width": 1.8500001,
 		"path:scaling/head_voxel_size": 0.98000014,
+		"path:scaling/body_voxel_width": 1.8500001,
+		"path:layers/jacket": false,
 		"path:skulls/skull_voxel_size": 1.1,
 		"path:scaling/first_person_scaling": 1.1,
 		"path:scaling/base_voxel_size": 0.54999983,

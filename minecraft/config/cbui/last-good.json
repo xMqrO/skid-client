@@ -6,7 +6,7 @@
     "uiFont": -1,
     "menuAnimations": false,
     "hubHelpSeen": false,
-    "hudHelpSeen": false,
+    "hudHelpSeen": true,
     "borderless": false,
     "chunkPace": 3,
     "tileDistance": 8,
@@ -90,7 +90,7 @@
   },
   "modules": {
     "Keystrokes": {
-      "enabled": true,
+      "enabled": false,
       "hudVisible": true,
       "anchor": "BOTTOM_RIGHT",
       "x": -5.0,
@@ -193,7 +193,7 @@
       }
     },
     "CPS": {
-      "enabled": true,
+      "enabled": false,
       "hudVisible": true,
       "anchor": "TOP_RIGHT",
       "x": -5.0,
@@ -228,7 +228,7 @@
       }
     },
     "FPS": {
-      "enabled": true,
+      "enabled": false,
       "hudVisible": true,
       "anchor": "TOP_LEFT",
       "x": 5.0,
@@ -351,7 +351,7 @@
       }
     },
     "Toggle sprint": {
-      "enabled": true,
+      "enabled": false,
       "hudVisible": true,
       "anchor": "BOTTOM_CENTER",
       "x": 0.0,
@@ -445,7 +445,7 @@
         "Arrows warn below": 2.0,
         "Warning color": -43691,
         "Warn below": 2.0,
-        "Per-item warnings": false
+        "Per-item warnings": true
       }
     },
     "Ping": {
@@ -1603,7 +1603,7 @@
         "Background music": 100.0,
         "Jukebox records": 100.0,
         "Mute your own footsteps": false,
-        "Throws slider set": false
+        "Throws slider set": true
       }
     },
     "Sounds": {
@@ -3547,7 +3547,7 @@
       }
     },
     "Build Height": {
-      "enabled": true,
+      "enabled": false,
       "hudVisible": true,
       "anchor": "CENTER_LEFT",
       "x": 5.0,
@@ -3613,7 +3613,7 @@
       }
     },
     "Hypixel Notifications": {
-      "enabled": true,
+      "enabled": false,
       "hudVisible": true,
       "anchor": "TOP_CENTER",
       "x": 0.0,

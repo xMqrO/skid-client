@@ -142,7 +142,7 @@ key_key.dynamic_fps.toggle_disabled:0
 key_Open luka module menu:54
 key_Toggle FPS profiler:0
 key_Open luka cosmetics:0
-key_Look around without turning:0
+key_Look around without turning:56
 key_Time Changer - push clock ahead:0
 key_Time Changer - pull clock back:0
 key_Flip hitboxes:0

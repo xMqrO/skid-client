@@ -16,7 +16,7 @@
 		"Skid frame gen settings": "key.keyboard.f9",
 		"Toggle enchant glint": "key.keyboard.unknown",
 		"key.togglePerspective": "key.keyboard.c",
-		"Look around without turning": "key.keyboard.unknown",
+		"Look around without turning": "key.keyboard.left.alt",
 		"key.left": "key.keyboard.a",
 		"Hide Screen": "key.keyboard.f1",
 		"key.chat": "key.keyboard.t",

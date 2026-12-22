@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "style": {
+    "Background": true,
+    "Background color": -923733772,
+    "Corner radius": 3.0,
+    "Padding": 4.0,
+    "Border": true,
+    "Border color": 1627389951,
+    "Chroma border": false,
+    "Text color": -14935518,
+    "Chroma text": false,
+    "Chroma speed": 4.0,
+    "Minecraft font": true,
+    "Text shadow": false
+  }
+}
